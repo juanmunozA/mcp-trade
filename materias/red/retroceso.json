@@ -13,14 +13,14 @@
  },
  "compra|OTE 62-79 % en killzone|2025-2026": {
   "al_minimo": {
-   "n": 255,
-   "r_medio": 0.017,
-   "gana_pct": 59.6
+   "n": 263,
+   "r_medio": -0.004,
+   "gana_pct": 58.6
   },
   "a_2R": {
-   "n": 288,
-   "r_medio": 0.016,
-   "gana_pct": 36.5
+   "n": 296,
+   "r_medio": 0.002,
+   "gana_pct": 36.1
   }
  },
  "compra|OTE 62-79 %|2022-2024": {
@@ -37,14 +37,14 @@
  },
  "compra|OTE 62-79 %|2025-2026": {
   "al_minimo": {
-   "n": 387,
-   "r_medio": -0.026,
-   "gana_pct": 57.9
+   "n": 399,
+   "r_medio": -0.045,
+   "gana_pct": 56.9
   },
   "a_2R": {
-   "n": 442,
-   "r_medio": 0.022,
-   "gana_pct": 36.7
+   "n": 454,
+   "r_medio": 0.004,
+   "gana_pct": 36.1
   }
  },
  "compra|en killzone|2022-2024": {
@@ -61,14 +61,14 @@
  },
  "compra|en killzone|2025-2026": {
   "al_minimo": {
-   "n": 1157,
-   "r_medio": -0.016,
-   "gana_pct": 59.7
+   "n": 1180,
+   "r_medio": -0.022,
+   "gana_pct": 59.6
   },
   "a_2R": {
-   "n": 1403,
-   "r_medio": -0.008,
-   "gana_pct": 35.4
+   "n": 1428,
+   "r_medio": -0.007,
+   "gana_pct": 35.5
   }
  },
  "compra|retroceso 30-50 %|2022-2024": {
@@ -85,14 +85,14 @@
  },
  "compra|retroceso 30-50 %|2025-2026": {
   "al_minimo": {
-   "n": 1005,
+   "n": 1018,
    "r_medio": -0.085,
-   "gana_pct": 57.8
+   "gana_pct": 57.9
   },
   "a_2R": {
-   "n": 1218,
+   "n": 1234,
    "r_medio": -0.014,
-   "gana_pct": 34.6
+   "gana_pct": 34.7
   }
  },
  "compra|retroceso 50-80 %|2022-2024": {
@@ -109,14 +109,14 @@
  },
  "compra|retroceso 50-80 %|2025-2026": {
   "al_minimo": {
-   "n": 822,
-   "r_medio": 0.021,
-   "gana_pct": 58.4
+   "n": 844,
+   "r_medio": 0.006,
+   "gana_pct": 57.8
   },
   "a_2R": {
-   "n": 948,
-   "r_medio": 0.026,
-   "gana_pct": 36.6
+   "n": 972,
+   "r_medio": 0.016,
+   "gana_pct": 36.3
   }
  },
  "compra|sin vacio|2022-2024": {
@@ -138,9 +138,9 @@
    "gana_pct": 65.3
   },
   "a_2R": {
-   "n": 113,
-   "r_medio": 0.13,
-   "gana_pct": 40.7
+   "n": 114,
+   "r_medio": 0.12,
+   "gana_pct": 40.4
   }
  },
  "compra|toco vacio|2022-2024": {
@@ -157,14 +157,14 @@
  },
  "compra|toco vacio|2025-2026": {
   "al_minimo": {
-   "n": 1755,
-   "r_medio": -0.035,
-   "gana_pct": 57.8
+   "n": 1790,
+   "r_medio": -0.041,
+   "gana_pct": 57.5
   },
   "a_2R": {
-   "n": 2053,
-   "r_medio": -0.003,
-   "gana_pct": 35.2
+   "n": 2092,
+   "r_medio": -0.007,
+   "gana_pct": 35.1
   }
  },
  "compra|todas|2022-2024": {
@@ -181,14 +181,14 @@
  },
  "compra|todas|2025-2026": {
   "al_minimo": {
-   "n": 1827,
-   "r_medio": -0.037,
-   "gana_pct": 58.1
+   "n": 1862,
+   "r_medio": -0.044,
+   "gana_pct": 57.8
   },
   "a_2R": {
-   "n": 2166,
-   "r_medio": 0.004,
-   "gana_pct": 35.5
+   "n": 2206,
+   "r_medio": -0.0,
+   "gana_pct": 35.4
   }
  },
  "venta|OTE 62-79 % en killzone|2022-2024": {
@@ -205,14 +205,14 @@
  },
  "venta|OTE 62-79 % en killzone|2025-2026": {
   "al_minimo": {
-   "n": 290,
-   "r_medio": 0.104,
-   "gana_pct": 58.6
+   "n": 294,
+   "r_medio": 0.109,
+   "gana_pct": 59.2
   },
   "a_2R": {
-   "n": 325,
-   "r_medio": 0.131,
-   "gana_pct": 38.5
+   "n": 329,
+   "r_medio": 0.135,
+   "gana_pct": 38.6
   }
  },
  "venta|OTE 62-79 %|2022-2024": {
@@ -229,13 +229,13 @@
  },
  "venta|OTE 62-79 %|2025-2026": {
   "al_minimo": {
-   "n": 448,
-   "r_medio": 0.059,
-   "gana_pct": 56.5
+   "n": 453,
+   "r_medio": 0.063,
+   "gana_pct": 57.0
   },
   "a_2R": {
-   "n": 495,
-   "r_medio": 0.136,
+   "n": 500,
+   "r_medio": 0.137,
    "gana_pct": 39.0
   }
  },
@@ -253,14 +253,14 @@
  },
  "venta|en killzone|2025-2026": {
   "al_minimo": {
-   "n": 1155,
+   "n": 1186,
    "r_medio": 0.005,
-   "gana_pct": 57.5
+   "gana_pct": 57.7
   },
   "a_2R": {
-   "n": 1374,
-   "r_medio": 0.042,
-   "gana_pct": 36.6
+   "n": 1412,
+   "r_medio": 0.037,
+   "gana_pct": 36.3
   }
  },
  "venta|retroceso 30-50 %|2022-2024": {
@@ -277,14 +277,14 @@
  },
  "venta|retroceso 30-50 %|2025-2026": {
   "al_minimo": {
-   "n": 932,
-   "r_medio": -0.079,
-   "gana_pct": 55.7
+   "n": 962,
+   "r_medio": -0.085,
+   "gana_pct": 55.4
   },
   "a_2R": {
-   "n": 1124,
-   "r_medio": -0.104,
-   "gana_pct": 31.6
+   "n": 1160,
+   "r_medio": -0.115,
+   "gana_pct": 31.2
   }
  },
  "venta|retroceso 50-80 %|2022-2024": {
@@ -301,13 +301,13 @@
  },
  "venta|retroceso 50-80 %|2025-2026": {
   "al_minimo": {
-   "n": 934,
-   "r_medio": 0.038,
-   "gana_pct": 55.6
+   "n": 947,
+   "r_medio": 0.042,
+   "gana_pct": 56.1
   },
   "a_2R": {
-   "n": 1058,
-   "r_medio": 0.104,
+   "n": 1072,
+   "r_medio": 0.105,
    "gana_pct": 38.2
   }
  },
@@ -325,14 +325,14 @@
  },
  "venta|sin vacio|2025-2026": {
   "al_minimo": {
-   "n": 122,
-   "r_medio": -0.019,
-   "gana_pct": 63.9
+   "n": 124,
+   "r_medio": -0.02,
+   "gana_pct": 63.7
   },
   "a_2R": {
-   "n": 177,
-   "r_medio": -0.031,
-   "gana_pct": 32.8
+   "n": 179,
+   "r_medio": -0.042,
+   "gana_pct": 32.4
   }
  },
  "venta|toco vacio|2022-2024": {
@@ -349,14 +349,14 @@
  },
  "venta|toco vacio|2025-2026": {
   "al_minimo": {
-   "n": 1744,
-   "r_medio": -0.02,
-   "gana_pct": 55.0
+   "n": 1785,
+   "r_medio": -0.022,
+   "gana_pct": 55.2
   },
   "a_2R": {
-   "n": 2005,
-   "r_medio": -0.0,
-   "gana_pct": 35.0
+   "n": 2053,
+   "r_medio": -0.007,
+   "gana_pct": 34.7
   }
  },
  "venta|todas|2022-2024": {
@@ -373,14 +373,14 @@
  },
  "venta|todas|2025-2026": {
   "al_minimo": {
-   "n": 1866,
-   "r_medio": -0.02,
-   "gana_pct": 55.6
+   "n": 1909,
+   "r_medio": -0.022,
+   "gana_pct": 55.7
   },
   "a_2R": {
-   "n": 2182,
-   "r_medio": -0.003,
-   "gana_pct": 34.8
+   "n": 2232,
+   "r_medio": -0.009,
+   "gana_pct": 34.5
   }
  }
 }

@@ -2,62 +2,62 @@
  "tol_atr": 0.25,
  "desde": "2022-01-01",
  "M15": {
-  "n": 3622,
-  "prof_p50": 0.758,
-  "prof_p75": 1.394,
+  "n": 3654,
+  "prof_p50": 0.76,
+  "prof_p75": 1.395,
   "atr_p50": 3.8,
   "atr_p75": 7.11,
-  "atr_p90": 12.19,
-  "usd_p50": 29.8,
+  "atr_p90": 12.17,
+  "usd_p50": 30.0,
   "horas_p50": 3.2,
   "pierna_atr_p50": 4.9,
   "sigue_pct": 75.9,
   "llega": {
    "23.6": 98.6,
-   "38.2": 89.6,
-   "50": 75.1,
+   "38.2": 89.7,
+   "50": 75.0,
    "61.8": 61.2,
    "78.6": 48.3,
    "100": 36.8
   },
   "por_pierna": {
    "4-6 ATR": {
-    "n": 2716,
+    "n": 2740,
     "prof_p50": 0.823,
-    "atr_p50": 3.74,
+    "atr_p50": 3.75,
     "llega": {
      "23.6": 100.0,
      "38.2": 96.5,
-     "50": 82.1,
+     "50": 82.0,
      "61.8": 66.6,
-     "78.6": 52.7,
-     "100": 40.2
+     "78.6": 52.8,
+     "100": 40.3
     }
    },
    "6-10 ATR": {
-    "n": 813,
-    "prof_p50": 0.583,
+    "n": 819,
+    "prof_p50": 0.579,
     "atr_p50": 4.11,
     "llega": {
      "23.6": 97.4,
-     "38.2": 72.1,
-     "50": 56.6,
-     "61.8": 47.0,
+     "38.2": 72.2,
+     "50": 56.4,
+     "61.8": 46.9,
      "78.6": 36.4,
      "100": 27.8
     }
    },
    "10+ ATR": {
-    "n": 93,
+    "n": 95,
     "prof_p50": 0.291,
     "atr_p50": 3.33,
     "llega": {
-     "23.6": 69.9,
-     "38.2": 41.9,
-     "50": 33.3,
-     "61.8": 28.0,
-     "78.6": 22.6,
-     "100": 16.1
+     "23.6": 69.5,
+     "38.2": 42.1,
+     "50": 33.7,
+     "61.8": 27.4,
+     "78.6": 22.1,
+     "100": 15.8
     }
    }
   },
@@ -68,47 +68,47 @@
      "n": 2006,
      "real_pct": 10.0,
      "placebo_pct": 9.4,
-     "lift": 1.07
-    },
-    "2025-2026": {
-     "n": 1267,
-     "real_pct": 10.2,
-     "placebo_pct": 9.7,
-     "lift": 1.05
-    },
-    "todo": {
-     "n": 3273,
-     "real_pct": 10.1,
-     "placebo_pct": 9.5,
      "lift": 1.06
     },
-    "antes_pct": 49.1,
-    "antes_pct_placebo": 51.4,
+    "2025-2026": {
+     "n": 1298,
+     "real_pct": 10.1,
+     "placebo_pct": 9.5,
+     "lift": 1.07
+    },
+    "todo": {
+     "n": 3304,
+     "real_pct": 10.0,
+     "placebo_pct": 9.4,
+     "lift": 1.06
+    },
+    "antes_pct": 48.8,
+    "antes_pct_placebo": 51.3,
     "antes_mediana_atr": 0.45,
     "pasa_mediana_atr": 0.5
    },
    "fvg": {
-    "con_nivel_pct": 83.5,
+    "con_nivel_pct": 83.6,
     "2022-2024": {
      "n": 1856,
-     "real_pct": 10.9,
-     "placebo_pct": 11.5,
-     "lift": 0.95
-    },
-    "2025-2026": {
-     "n": 1167,
      "real_pct": 10.9,
      "placebo_pct": 11.7,
      "lift": 0.93
     },
-    "todo": {
-     "n": 3023,
-     "real_pct": 10.9,
-     "placebo_pct": 11.6,
-     "lift": 0.94
+    "2025-2026": {
+     "n": 1197,
+     "real_pct": 11.1,
+     "placebo_pct": 12.1,
+     "lift": 0.92
     },
-    "antes_pct": 40.5,
-    "antes_pct_placebo": 45.4,
+    "todo": {
+     "n": 3053,
+     "real_pct": 11.0,
+     "placebo_pct": 11.8,
+     "lift": 0.93
+    },
+    "antes_pct": 40.4,
+    "antes_pct_placebo": 44.7,
     "antes_mediana_atr": 0.44,
     "pasa_mediana_atr": 0.47
    },
@@ -117,53 +117,53 @@
     "2022-2024": {
      "n": 2225,
      "real_pct": 16.2,
-     "placebo_pct": 15.7,
-     "lift": 1.03
+     "placebo_pct": 15.9,
+     "lift": 1.02
     },
     "2025-2026": {
-     "n": 1367,
-     "real_pct": 18.2,
-     "placebo_pct": 15.7,
-     "lift": 1.16
+     "n": 1399,
+     "real_pct": 18.0,
+     "placebo_pct": 16.0,
+     "lift": 1.13
     },
     "todo": {
-     "n": 3592,
-     "real_pct": 17.0,
-     "placebo_pct": 15.7,
-     "lift": 1.08
+     "n": 3624,
+     "real_pct": 16.9,
+     "placebo_pct": 16.0,
+     "lift": 1.06
     },
     "antes_pct": 56.8,
-    "antes_pct_placebo": 55.8,
+    "antes_pct_placebo": 54.5,
     "antes_mediana_atr": 0.41,
     "pasa_mediana_atr": 0.34
    },
    "piv": {
-    "con_nivel_pct": 95.5,
+    "con_nivel_pct": 95.4,
     "2022-2024": {
      "n": 2132,
      "real_pct": 9.0,
-     "placebo_pct": 8.6,
-     "lift": 1.04
+     "placebo_pct": 8.8,
+     "lift": 1.03
     },
     "2025-2026": {
-     "n": 1327,
+     "n": 1355,
      "real_pct": 7.5,
-     "placebo_pct": 8.2,
+     "placebo_pct": 8.3,
      "lift": 0.91
     },
     "todo": {
-     "n": 3459,
+     "n": 3487,
      "real_pct": 8.4,
-     "placebo_pct": 8.4,
-     "lift": 1.0
+     "placebo_pct": 8.6,
+     "lift": 0.98
     },
-    "antes_pct": 46.8,
-    "antes_pct_placebo": 47.6,
+    "antes_pct": 46.7,
+    "antes_pct_placebo": 47.5,
     "antes_mediana_atr": 0.49,
     "pasa_mediana_atr": 0.49
    },
    "r50": {
-    "con_nivel_pct": 66.2,
+    "con_nivel_pct": 66.5,
     "2022-2024": {
      "n": 1131,
      "real_pct": 4.5,
@@ -171,44 +171,44 @@
      "lift": 1.07
     },
     "2025-2026": {
-     "n": 1266,
-     "real_pct": 8.1,
-     "placebo_pct": 7.5,
-     "lift": 1.07
+     "n": 1298,
+     "real_pct": 8.2,
+     "placebo_pct": 7.8,
+     "lift": 1.04
     },
     "todo": {
-     "n": 2397,
-     "real_pct": 6.4,
-     "placebo_pct": 6.0,
-     "lift": 1.07
+     "n": 2429,
+     "real_pct": 6.5,
+     "placebo_pct": 6.1,
+     "lift": 1.05
     },
     "antes_pct": 57.3,
-    "antes_pct_placebo": 49.7,
+    "antes_pct_placebo": 50.3,
     "antes_mediana_atr": 0.51,
-    "pasa_mediana_atr": 0.56
+    "pasa_mediana_atr": 0.55
    },
    "r10": {
     "con_nivel_pct": 99.9,
     "2022-2024": {
      "n": 2246,
      "real_pct": 11.5,
-     "placebo_pct": 11.3,
+     "placebo_pct": 11.2,
      "lift": 1.02
     },
     "2025-2026": {
-     "n": 1372,
-     "real_pct": 32.4,
-     "placebo_pct": 34.1,
-     "lift": 0.95
+     "n": 1404,
+     "real_pct": 32.8,
+     "placebo_pct": 34.2,
+     "lift": 0.96
     },
     "todo": {
-     "n": 3618,
-     "real_pct": 19.4,
-     "placebo_pct": 19.9,
+     "n": 3650,
+     "real_pct": 19.7,
+     "placebo_pct": 20.1,
      "lift": 0.98
     },
-    "antes_pct": 52.3,
-    "antes_pct_placebo": 48.6,
+    "antes_pct": 52.2,
+    "antes_pct_placebo": 49.5,
     "antes_mediana_atr": 0.38,
     "pasa_mediana_atr": 0.38
    },
@@ -217,23 +217,23 @@
     "2022-2024": {
      "n": 2250,
      "real_pct": 32.8,
-     "placebo_pct": 32.8,
-     "lift": 1.0
+     "placebo_pct": 32.6,
+     "lift": 1.01
     },
     "2025-2026": {
-     "n": 1372,
-     "real_pct": 31.8,
-     "placebo_pct": 32.6,
-     "lift": 0.98
-    },
-    "todo": {
-     "n": 3622,
-     "real_pct": 32.4,
-     "placebo_pct": 32.7,
+     "n": 1404,
+     "real_pct": 31.6,
+     "placebo_pct": 31.9,
      "lift": 0.99
     },
+    "todo": {
+     "n": 3654,
+     "real_pct": 32.3,
+     "placebo_pct": 32.3,
+     "lift": 1.0
+    },
     "antes_pct": 42.8,
-    "antes_pct_placebo": 45.4,
+    "antes_pct_placebo": 45.6,
     "antes_mediana_atr": 0.17,
     "pasa_mediana_atr": 0.23
    },
@@ -242,23 +242,23 @@
     "2022-2024": {
      "n": 2250,
      "real_pct": 36.4,
-     "placebo_pct": 36.6,
-     "lift": 1.0
+     "placebo_pct": 37.0,
+     "lift": 0.99
     },
     "2025-2026": {
-     "n": 1372,
-     "real_pct": 38.4,
-     "placebo_pct": 37.2,
-     "lift": 1.03
-    },
-    "todo": {
-     "n": 3622,
-     "real_pct": 37.2,
-     "placebo_pct": 36.8,
+     "n": 1404,
+     "real_pct": 38.3,
+     "placebo_pct": 37.8,
      "lift": 1.01
     },
-    "antes_pct": 48.8,
-    "antes_pct_placebo": 50.4,
+    "todo": {
+     "n": 3654,
+     "real_pct": 37.2,
+     "placebo_pct": 37.3,
+     "lift": 1.0
+    },
+    "antes_pct": 48.6,
+    "antes_pct_placebo": 49.9,
     "antes_mediana_atr": 0.27,
     "pasa_mediana_atr": 0.28
    },
@@ -268,47 +268,47 @@
      "n": 1292,
      "real_pct": 5.3,
      "placebo_pct": 5.0,
-     "lift": 1.04
+     "lift": 1.05
     },
     "2025-2026": {
-     "n": 790,
-     "real_pct": 4.4,
-     "placebo_pct": 5.3,
-     "lift": 0.84
+     "n": 810,
+     "real_pct": 4.3,
+     "placebo_pct": 4.9,
+     "lift": 0.89
     },
     "todo": {
-     "n": 2082,
+     "n": 2102,
      "real_pct": 4.9,
-     "placebo_pct": 5.1,
-     "lift": 0.96
+     "placebo_pct": 5.0,
+     "lift": 0.99
     },
-    "antes_pct": 53.0,
-    "antes_pct_placebo": 53.1,
+    "antes_pct": 53.1,
+    "antes_pct_placebo": 54.4,
     "antes_mediana_atr": 0.58,
-    "pasa_mediana_atr": 0.5
+    "pasa_mediana_atr": 0.51
    },
    "fvg1h": {
-    "con_nivel_pct": 48.7,
+    "con_nivel_pct": 48.9,
     "2022-2024": {
      "n": 1028,
      "real_pct": 6.3,
-     "placebo_pct": 6.9,
-     "lift": 0.92
+     "placebo_pct": 6.6,
+     "lift": 0.96
     },
     "2025-2026": {
-     "n": 737,
+     "n": 758,
      "real_pct": 6.5,
-     "placebo_pct": 6.4,
-     "lift": 1.01
+     "placebo_pct": 6.5,
+     "lift": 0.99
     },
     "todo": {
-     "n": 1765,
+     "n": 1786,
      "real_pct": 6.4,
-     "placebo_pct": 6.7,
-     "lift": 0.95
+     "placebo_pct": 6.6,
+     "lift": 0.97
     },
-    "antes_pct": 51.0,
-    "antes_pct_placebo": 48.7,
+    "antes_pct": 51.2,
+    "antes_pct_placebo": 50.0,
     "antes_mediana_atr": 0.48,
     "pasa_mediana_atr": 0.49
    }
@@ -320,120 +320,120 @@
     "2022-2024": {
      "n": 1688,
      "real_pct": 13.4,
-     "placebo_pct": 11.3,
+     "placebo_pct": 11.2,
      "lift": 1.19
     },
     "2025-2026": {
-     "n": 1108,
-     "real_pct": 12.2,
-     "placebo_pct": 11.4,
-     "lift": 1.07
+     "n": 1137,
+     "real_pct": 12.1,
+     "placebo_pct": 11.6,
+     "lift": 1.05
     },
     "todo": {
-     "n": 2796,
+     "n": 2825,
      "real_pct": 12.9,
-     "placebo_pct": 11.3,
-     "lift": 1.14
+     "placebo_pct": 11.4,
+     "lift": 1.13
     }
    },
    "fvg": {
     "2022-2024": {
      "n": 1396,
      "real_pct": 11.0,
-     "placebo_pct": 11.1,
-     "lift": 1.0
+     "placebo_pct": 10.9,
+     "lift": 1.01
     },
     "2025-2026": {
-     "n": 916,
+     "n": 938,
      "real_pct": 12.0,
-     "placebo_pct": 11.3,
-     "lift": 1.06
+     "placebo_pct": 11.2,
+     "lift": 1.08
     },
     "todo": {
-     "n": 2312,
+     "n": 2334,
      "real_pct": 11.4,
-     "placebo_pct": 11.2,
-     "lift": 1.02
+     "placebo_pct": 11.0,
+     "lift": 1.04
     }
    },
    "swing": {
     "2022-2024": {
      "n": 2150,
      "real_pct": 27.5,
-     "placebo_pct": 26.6,
-     "lift": 1.03
+     "placebo_pct": 27.0,
+     "lift": 1.02
     },
     "2025-2026": {
-     "n": 1315,
+     "n": 1347,
      "real_pct": 26.6,
-     "placebo_pct": 27.0,
-     "lift": 0.99
+     "placebo_pct": 27.5,
+     "lift": 0.97
     },
     "todo": {
-     "n": 3465,
-     "real_pct": 27.2,
-     "placebo_pct": 26.8,
-     "lift": 1.02
+     "n": 3497,
+     "real_pct": 27.1,
+     "placebo_pct": 27.2,
+     "lift": 1.0
     }
    },
    "piv": {
     "2022-2024": {
      "n": 2142,
      "real_pct": 11.0,
-     "placebo_pct": 10.4,
-     "lift": 1.06
+     "placebo_pct": 10.0,
+     "lift": 1.09
     },
     "2025-2026": {
-     "n": 1306,
-     "real_pct": 10.4,
-     "placebo_pct": 10.1,
+     "n": 1338,
+     "real_pct": 10.5,
+     "placebo_pct": 10.2,
      "lift": 1.03
     },
     "todo": {
-     "n": 3448,
+     "n": 3480,
      "real_pct": 10.8,
-     "placebo_pct": 10.3,
-     "lift": 1.05
+     "placebo_pct": 10.1,
+     "lift": 1.07
     }
    },
    "r50": {
     "2022-2024": {
      "n": 1082,
      "real_pct": 6.3,
-     "placebo_pct": 4.9,
-     "lift": 1.28
+     "placebo_pct": 5.0,
+     "lift": 1.27
     },
     "2025-2026": {
-     "n": 1264,
-     "real_pct": 10.6,
+     "n": 1296,
+     "real_pct": 11.0,
      "placebo_pct": 9.2,
-     "lift": 1.15
+     "lift": 1.19
     },
     "todo": {
-     "n": 2346,
-     "real_pct": 8.6,
-     "placebo_pct": 7.2,
-     "lift": 1.19
+     "n": 2378,
+     "real_pct": 8.8,
+     "placebo_pct": 7.3,
+     "lift": 1.22
     }
    },
    "r10": {
     "2022-2024": {
      "n": 2247,
      "real_pct": 14.6,
-     "placebo_pct": 13.1,
-     "lift": 1.11
+     "placebo_pct": 13.2,
+     "lift": 1.1
     },
     "2025-2026": {
-     "n": 1372,
-     "real_pct": 43.6,
-     "placebo_pct": 40.7,
+     "n": 1404,
+     "real_pct": 43.7,
+     "placebo_pct": 41.0,
      "lift": 1.07
     },
     "todo": {
-     "n": 3619,
-     "real_pct": 25.6,
-     "placebo_pct": 23.6,
-     "lift": 1.09
+     "n": 3651,
+     "real_pct": 25.8,
+     "placebo_pct": 23.9,
+     "lift": 1.08
     }
    },
    "cualquiera": {
@@ -444,15 +444,15 @@
      "lift": 1.07
     },
     "2025-2026": {
-     "n": 1371,
-     "real_pct": 45.1,
-     "placebo_pct": 44.7,
-     "lift": 1.01
+     "n": 1403,
+     "real_pct": 45.2,
+     "placebo_pct": 45.1,
+     "lift": 1.0
     },
     "todo": {
-     "n": 3619,
+     "n": 3651,
      "real_pct": 45.9,
-     "placebo_pct": 43.9,
+     "placebo_pct": 44.1,
      "lift": 1.04
     }
    },
@@ -460,88 +460,88 @@
     "2022-2024": {
      "n": 1251,
      "real_pct": 9.3,
-     "placebo_pct": 7.8,
-     "lift": 1.19
+     "placebo_pct": 8.1,
+     "lift": 1.14
     },
     "2025-2026": {
-     "n": 778,
-     "real_pct": 8.7,
+     "n": 796,
+     "real_pct": 8.8,
      "placebo_pct": 7.8,
-     "lift": 1.11
+     "lift": 1.12
     },
     "todo": {
-     "n": 2029,
+     "n": 2047,
      "real_pct": 9.1,
-     "placebo_pct": 7.8,
-     "lift": 1.16
+     "placebo_pct": 8.0,
+     "lift": 1.13
     }
    },
    "fvg1h": {
     "2022-2024": {
      "n": 1037,
      "real_pct": 6.8,
-     "placebo_pct": 7.6,
-     "lift": 0.9
+     "placebo_pct": 7.7,
+     "lift": 0.89
     },
     "2025-2026": {
-     "n": 712,
-     "real_pct": 7.2,
+     "n": 737,
+     "real_pct": 7.1,
      "placebo_pct": 8.4,
-     "lift": 0.85
+     "lift": 0.84
     },
     "todo": {
-     "n": 1749,
-     "real_pct": 7.0,
-     "placebo_pct": 7.9,
-     "lift": 0.88
+     "n": 1774,
+     "real_pct": 6.9,
+     "placebo_pct": 8.0,
+     "lift": 0.87
     }
    }
   }
  },
  "H1": {
-  "n": 867,
-  "prof_p50": 0.765,
-  "prof_p75": 1.409,
-  "atr_p50": 3.94,
-  "atr_p75": 7.09,
-  "atr_p90": 12.88,
-  "usd_p50": 63.2,
+  "n": 874,
+  "prof_p50": 0.762,
+  "prof_p75": 1.407,
+  "atr_p50": 3.93,
+  "atr_p75": 7.07,
+  "atr_p90": 12.83,
+  "usd_p50": 63.1,
   "horas_p50": 13.0,
   "pierna_atr_p50": 4.8,
-  "sigue_pct": 78.2,
+  "sigue_pct": 78.3,
   "llega": {
    "23.6": 99.4,
-   "38.2": 90.9,
+   "38.2": 91.0,
    "50": 77.7,
-   "61.8": 64.1,
-   "78.6": 49.4,
-   "100": 38.2
+   "61.8": 63.7,
+   "78.6": 49.1,
+   "100": 38.0
   },
   "por_pierna": {
    "4-6 ATR": {
-    "n": 681,
-    "prof_p50": 0.879,
-    "atr_p50": 4.05,
+    "n": 686,
+    "prof_p50": 0.875,
+    "atr_p50": 4.03,
     "llega": {
      "23.6": 100.0,
      "38.2": 97.7,
-     "50": 85.3,
-     "61.8": 70.0,
-     "78.6": 55.7,
-     "100": 43.5
+     "50": 85.1,
+     "61.8": 69.7,
+     "78.6": 55.4,
+     "100": 43.3
     }
    },
    "6-10 ATR": {
-    "n": 173,
-    "prof_p50": 0.514,
-    "atr_p50": 3.46,
+    "n": 175,
+    "prof_p50": 0.516,
+    "atr_p50": 3.6,
     "llega": {
      "23.6": 98.3,
-     "38.2": 66.5,
-     "50": 50.3,
-     "61.8": 42.2,
-     "78.6": 27.2,
-     "100": 19.1
+     "38.2": 66.9,
+     "50": 50.9,
+     "61.8": 41.7,
+     "78.6": 26.9,
+     "100": 18.9
     }
    }
   },
@@ -551,48 +551,48 @@
     "2022-2024": {
      "n": 483,
      "real_pct": 10.1,
-     "placebo_pct": 9.4,
-     "lift": 1.08
+     "placebo_pct": 9.1,
+     "lift": 1.11
     },
     "2025-2026": {
-     "n": 304,
-     "real_pct": 8.9,
-     "placebo_pct": 8.9,
-     "lift": 1.0
+     "n": 311,
+     "real_pct": 8.4,
+     "placebo_pct": 9.1,
+     "lift": 0.92
     },
     "todo": {
-     "n": 787,
-     "real_pct": 9.7,
-     "placebo_pct": 9.2,
-     "lift": 1.05
+     "n": 794,
+     "real_pct": 9.4,
+     "placebo_pct": 9.1,
+     "lift": 1.04
     },
-    "antes_pct": 49.8,
-    "antes_pct_placebo": 50.8,
+    "antes_pct": 49.3,
+    "antes_pct_placebo": 50.4,
     "antes_mediana_atr": 0.47,
     "pasa_mediana_atr": 0.44
    },
    "fvg": {
-    "con_nivel_pct": 82.6,
+    "con_nivel_pct": 82.7,
     "2022-2024": {
      "n": 444,
      "real_pct": 13.7,
      "placebo_pct": 10.7,
-     "lift": 1.28
+     "lift": 1.29
     },
     "2025-2026": {
-     "n": 272,
-     "real_pct": 12.1,
-     "placebo_pct": 12.5,
-     "lift": 0.97
+     "n": 279,
+     "real_pct": 12.2,
+     "placebo_pct": 12.8,
+     "lift": 0.96
     },
     "todo": {
-     "n": 716,
+     "n": 723,
      "real_pct": 13.1,
-     "placebo_pct": 11.4,
+     "placebo_pct": 11.5,
      "lift": 1.15
     },
-    "antes_pct": 40.7,
-    "antes_pct_placebo": 43.4,
+    "antes_pct": 41.5,
+    "antes_pct_placebo": 44.5,
     "antes_mediana_atr": 0.41,
     "pasa_mediana_atr": 0.42
    },
@@ -601,23 +601,23 @@
     "2022-2024": {
      "n": 532,
      "real_pct": 12.2,
-     "placebo_pct": 13.6,
-     "lift": 0.9
+     "placebo_pct": 13.5,
+     "lift": 0.91
     },
     "2025-2026": {
-     "n": 324,
+     "n": 331,
      "real_pct": 14.8,
-     "placebo_pct": 14.9,
-     "lift": 0.99
+     "placebo_pct": 14.7,
+     "lift": 1.0
     },
     "todo": {
-     "n": 856,
+     "n": 863,
      "real_pct": 13.2,
-     "placebo_pct": 14.1,
-     "lift": 0.94
+     "placebo_pct": 14.0,
+     "lift": 0.95
     },
-    "antes_pct": 60.7,
-    "antes_pct_placebo": 55.5,
+    "antes_pct": 60.4,
+    "antes_pct_placebo": 58.0,
     "antes_mediana_atr": 0.43,
     "pasa_mediana_atr": 0.39
    },
@@ -626,48 +626,48 @@
     "2022-2024": {
      "n": 540,
      "real_pct": 15.2,
-     "placebo_pct": 15.8,
-     "lift": 0.96
+     "placebo_pct": 16.8,
+     "lift": 0.9
     },
     "2025-2026": {
-     "n": 326,
-     "real_pct": 17.8,
-     "placebo_pct": 16.4,
-     "lift": 1.09
+     "n": 333,
+     "real_pct": 18.0,
+     "placebo_pct": 16.6,
+     "lift": 1.08
     },
     "todo": {
-     "n": 866,
-     "real_pct": 16.2,
-     "placebo_pct": 16.0,
-     "lift": 1.01
+     "n": 873,
+     "real_pct": 16.3,
+     "placebo_pct": 16.7,
+     "lift": 0.97
     },
-    "antes_pct": 51.9,
-    "antes_pct_placebo": 50.2,
-    "antes_mediana_atr": 0.46,
+    "antes_pct": 51.5,
+    "antes_pct_placebo": 49.9,
+    "antes_mediana_atr": 0.45,
     "pasa_mediana_atr": 0.47
    },
    "r50": {
-    "con_nivel_pct": 90.1,
+    "con_nivel_pct": 90.2,
     "2022-2024": {
      "n": 457,
      "real_pct": 4.8,
-     "placebo_pct": 5.1,
-     "lift": 0.95
+     "placebo_pct": 5.2,
+     "lift": 0.93
     },
     "2025-2026": {
-     "n": 324,
-     "real_pct": 19.1,
-     "placebo_pct": 14.3,
-     "lift": 1.34
+     "n": 331,
+     "real_pct": 19.3,
+     "placebo_pct": 14.7,
+     "lift": 1.31
     },
     "todo": {
-     "n": 781,
-     "real_pct": 10.8,
-     "placebo_pct": 8.9,
-     "lift": 1.21
+     "n": 788,
+     "real_pct": 10.9,
+     "placebo_pct": 9.2,
+     "lift": 1.19
     },
-    "antes_pct": 52.9,
-    "antes_pct_placebo": 48.0,
+    "antes_pct": 52.6,
+    "antes_pct_placebo": 48.6,
     "antes_mediana_atr": 0.51,
     "pasa_mediana_atr": 0.51
    },
@@ -676,48 +676,48 @@
     "2022-2024": {
      "n": 541,
      "real_pct": 25.1,
-     "placebo_pct": 22.0,
-     "lift": 1.14
+     "placebo_pct": 22.4,
+     "lift": 1.12
     },
     "2025-2026": {
-     "n": 326,
-     "real_pct": 60.7,
-     "placebo_pct": 61.3,
+     "n": 333,
+     "real_pct": 61.3,
+     "placebo_pct": 62.1,
      "lift": 0.99
     },
     "todo": {
-     "n": 867,
-     "real_pct": 38.5,
-     "placebo_pct": 36.7,
-     "lift": 1.05
+     "n": 874,
+     "real_pct": 38.9,
+     "placebo_pct": 37.5,
+     "lift": 1.04
     },
     "antes_pct": 54.3,
-    "antes_pct_placebo": 48.5,
-    "antes_mediana_atr": 0.25,
-    "pasa_mediana_atr": 0.26
+    "antes_pct_placebo": 49.3,
+    "antes_mediana_atr": 0.24,
+    "pasa_mediana_atr": 0.25
    },
    "fib": {
     "con_nivel_pct": 100.0,
     "2022-2024": {
      "n": 541,
      "real_pct": 30.5,
-     "placebo_pct": 31.7,
-     "lift": 0.96
+     "placebo_pct": 31.2,
+     "lift": 0.98
     },
     "2025-2026": {
-     "n": 326,
+     "n": 333,
      "real_pct": 29.4,
-     "placebo_pct": 31.1,
-     "lift": 0.95
+     "placebo_pct": 32.6,
+     "lift": 0.9
     },
     "todo": {
-     "n": 867,
+     "n": 874,
      "real_pct": 30.1,
-     "placebo_pct": 31.5,
-     "lift": 0.96
+     "placebo_pct": 31.8,
+     "lift": 0.95
     },
-    "antes_pct": 41.7,
-    "antes_pct_placebo": 41.8,
+    "antes_pct": 41.8,
+    "antes_pct_placebo": 43.0,
     "antes_mediana_atr": 0.18,
     "pasa_mediana_atr": 0.24
    },
@@ -726,23 +726,23 @@
     "2022-2024": {
      "n": 541,
      "real_pct": 39.6,
-     "placebo_pct": 39.1,
-     "lift": 1.01
+     "placebo_pct": 39.9,
+     "lift": 0.99
     },
     "2025-2026": {
-     "n": 326,
-     "real_pct": 42.3,
-     "placebo_pct": 41.3,
-     "lift": 1.03
+     "n": 333,
+     "real_pct": 42.0,
+     "placebo_pct": 42.0,
+     "lift": 1.0
     },
     "todo": {
-     "n": 867,
-     "real_pct": 40.6,
-     "placebo_pct": 39.9,
-     "lift": 1.02
+     "n": 874,
+     "real_pct": 40.5,
+     "placebo_pct": 40.7,
+     "lift": 0.99
     },
-    "antes_pct": 50.9,
-    "antes_pct_placebo": 50.4,
+    "antes_pct": 50.7,
+    "antes_pct_placebo": 50.2,
     "antes_mediana_atr": 0.26,
     "pasa_mediana_atr": 0.24
    }
@@ -755,79 +755,79 @@
      "n": 409,
      "real_pct": 14.4,
      "placebo_pct": 11.5,
-     "lift": 1.25
+     "lift": 1.26
     },
     "2025-2026": {
-     "n": 240,
-     "real_pct": 14.6,
-     "placebo_pct": 11.9,
-     "lift": 1.23
+     "n": 246,
+     "real_pct": 14.2,
+     "placebo_pct": 12.3,
+     "lift": 1.16
     },
     "todo": {
-     "n": 649,
-     "real_pct": 14.5,
-     "placebo_pct": 11.7,
-     "lift": 1.24
+     "n": 655,
+     "real_pct": 14.4,
+     "placebo_pct": 11.8,
+     "lift": 1.22
     }
    },
    "fvg": {
     "2022-2024": {
      "n": 327,
      "real_pct": 11.6,
-     "placebo_pct": 11.0,
-     "lift": 1.06
+     "placebo_pct": 10.2,
+     "lift": 1.14
     },
     "2025-2026": {
-     "n": 202,
-     "real_pct": 14.4,
-     "placebo_pct": 13.4,
-     "lift": 1.07
+     "n": 208,
+     "real_pct": 13.9,
+     "placebo_pct": 14.0,
+     "lift": 1.0
     },
     "todo": {
-     "n": 529,
-     "real_pct": 12.7,
-     "placebo_pct": 11.9,
-     "lift": 1.06
+     "n": 535,
+     "real_pct": 12.5,
+     "placebo_pct": 11.7,
+     "lift": 1.07
     }
    },
    "swing": {
     "2022-2024": {
      "n": 516,
      "real_pct": 26.7,
-     "placebo_pct": 26.0,
-     "lift": 1.03
+     "placebo_pct": 26.6,
+     "lift": 1.01
     },
     "2025-2026": {
-     "n": 308,
-     "real_pct": 26.0,
-     "placebo_pct": 27.3,
+     "n": 315,
+     "real_pct": 25.4,
+     "placebo_pct": 26.6,
      "lift": 0.95
     },
     "todo": {
-     "n": 824,
-     "real_pct": 26.5,
-     "placebo_pct": 26.5,
-     "lift": 1.0
+     "n": 831,
+     "real_pct": 26.2,
+     "placebo_pct": 26.6,
+     "lift": 0.99
     }
    },
    "piv": {
     "2022-2024": {
      "n": 532,
      "real_pct": 19.0,
-     "placebo_pct": 17.3,
-     "lift": 1.1
+     "placebo_pct": 17.7,
+     "lift": 1.07
     },
     "2025-2026": {
-     "n": 322,
-     "real_pct": 19.3,
-     "placebo_pct": 16.7,
-     "lift": 1.15
+     "n": 329,
+     "real_pct": 19.5,
+     "placebo_pct": 17.6,
+     "lift": 1.11
     },
     "todo": {
-     "n": 854,
-     "real_pct": 19.1,
-     "placebo_pct": 17.1,
-     "lift": 1.12
+     "n": 861,
+     "real_pct": 19.2,
+     "placebo_pct": 17.7,
+     "lift": 1.09
     }
    },
    "r50": {
@@ -838,91 +838,91 @@
      "lift": 1.48
     },
     "2025-2026": {
-     "n": 325,
+     "n": 332,
      "real_pct": 17.5,
-     "placebo_pct": 18.1,
+     "placebo_pct": 18.0,
      "lift": 0.97
     },
     "todo": {
-     "n": 789,
-     "real_pct": 12.5,
-     "placebo_pct": 11.0,
-     "lift": 1.14
+     "n": 796,
+     "real_pct": 12.6,
+     "placebo_pct": 11.1,
+     "lift": 1.13
     }
    },
    "r10": {
     "2022-2024": {
      "n": 541,
      "real_pct": 31.8,
-     "placebo_pct": 27.6,
-     "lift": 1.15
+     "placebo_pct": 27.1,
+     "lift": 1.17
     },
     "2025-2026": {
-     "n": 326,
-     "real_pct": 75.8,
-     "placebo_pct": 74.1,
-     "lift": 1.02
+     "n": 333,
+     "real_pct": 76.3,
+     "placebo_pct": 74.2,
+     "lift": 1.03
     },
     "todo": {
-     "n": 867,
-     "real_pct": 48.3,
-     "placebo_pct": 45.1,
-     "lift": 1.07
+     "n": 874,
+     "real_pct": 48.7,
+     "placebo_pct": 45.0,
+     "lift": 1.08
     }
    },
    "cualquiera": {
     "2022-2024": {
      "n": 541,
      "real_pct": 52.3,
-     "placebo_pct": 47.6,
-     "lift": 1.1
+     "placebo_pct": 48.1,
+     "lift": 1.09
     },
     "2025-2026": {
-     "n": 326,
-     "real_pct": 51.5,
-     "placebo_pct": 48.8,
-     "lift": 1.06
+     "n": 333,
+     "real_pct": 51.1,
+     "placebo_pct": 49.3,
+     "lift": 1.03
     },
     "todo": {
-     "n": 867,
-     "real_pct": 52.0,
-     "placebo_pct": 48.0,
-     "lift": 1.08
+     "n": 874,
+     "real_pct": 51.8,
+     "placebo_pct": 48.6,
+     "lift": 1.07
     }
    }
   }
  },
  "H4": {
-  "n": 232,
-  "prof_p50": 0.668,
-  "prof_p75": 1.238,
-  "atr_p50": 3.61,
-  "atr_p75": 6.34,
-  "atr_p90": 9.41,
-  "usd_p50": 112.7,
+  "n": 234,
+  "prof_p50": 0.665,
+  "prof_p75": 1.235,
+  "atr_p50": 3.6,
+  "atr_p75": 6.32,
+  "atr_p90": 9.34,
+  "usd_p50": 109.9,
   "horas_p50": 40.0,
   "pierna_atr_p50": 4.9,
-  "sigue_pct": 73.3,
+  "sigue_pct": 73.5,
   "llega": {
    "23.6": 99.1,
-   "38.2": 90.9,
-   "50": 73.3,
-   "61.8": 57.8,
-   "78.6": 42.7,
-   "100": 33.6
+   "38.2": 91.0,
+   "50": 73.1,
+   "61.8": 57.3,
+   "78.6": 42.3,
+   "100": 33.3
   },
   "por_pierna": {
    "4-6 ATR": {
-    "n": 173,
-    "prof_p50": 0.752,
-    "atr_p50": 3.5,
+    "n": 175,
+    "prof_p50": 0.743,
+    "atr_p50": 3.49,
     "llega": {
      "23.6": 100.0,
-     "38.2": 96.5,
-     "50": 82.1,
-     "61.8": 64.7,
-     "78.6": 48.6,
-     "100": 39.3
+     "38.2": 96.6,
+     "50": 81.7,
+     "61.8": 64.0,
+     "78.6": 48.0,
+     "100": 38.9
     }
    },
    "6-10 ATR": {
@@ -941,52 +941,52 @@
   },
   "estaciones": {
    "ob": {
-    "con_nivel_pct": 90.1,
+    "con_nivel_pct": 90.2,
     "2022-2024": {
      "n": 130,
      "real_pct": 16.9,
-     "placebo_pct": 11.0,
-     "lift": 1.53
+     "placebo_pct": 11.7,
+     "lift": 1.45
     },
     "2025-2026": {
-     "n": 79,
-     "real_pct": 5.1,
-     "placebo_pct": 11.6,
-     "lift": 0.43
+     "n": 81,
+     "real_pct": 4.9,
+     "placebo_pct": 13.2,
+     "lift": 0.37
     },
     "todo": {
-     "n": 209,
-     "real_pct": 12.4,
-     "placebo_pct": 11.3,
-     "lift": 1.1
+     "n": 211,
+     "real_pct": 12.3,
+     "placebo_pct": 12.2,
+     "lift": 1.01
     },
-    "antes_pct": 47.7,
-    "antes_pct_placebo": 52.1,
+    "antes_pct": 48.3,
+    "antes_pct_placebo": 52.9,
     "antes_mediana_atr": 0.56,
     "pasa_mediana_atr": 0.43
    },
    "fvg": {
-    "con_nivel_pct": 81.0,
+    "con_nivel_pct": 81.2,
     "2022-2024": {
      "n": 115,
      "real_pct": 10.4,
-     "placebo_pct": 12.4,
-     "lift": 0.84
+     "placebo_pct": 12.3,
+     "lift": 0.85
     },
     "2025-2026": {
-     "n": 73,
-     "real_pct": 13.7,
-     "placebo_pct": 13.4,
-     "lift": 1.02
+     "n": 75,
+     "real_pct": 13.3,
+     "placebo_pct": 13.6,
+     "lift": 0.98
     },
     "todo": {
-     "n": 188,
-     "real_pct": 11.7,
+     "n": 190,
+     "real_pct": 11.6,
      "placebo_pct": 12.8,
      "lift": 0.91
     },
     "antes_pct": 49.5,
-    "antes_pct_placebo": 47.5,
+    "antes_pct_placebo": 39.7,
     "antes_mediana_atr": 0.48,
     "pasa_mediana_atr": 0.56
    },
@@ -995,23 +995,23 @@
     "2022-2024": {
      "n": 143,
      "real_pct": 16.8,
-     "placebo_pct": 13.7,
-     "lift": 1.23
+     "placebo_pct": 15.0,
+     "lift": 1.12
     },
     "2025-2026": {
-     "n": 88,
-     "real_pct": 13.6,
-     "placebo_pct": 15.0,
-     "lift": 0.91
+     "n": 90,
+     "real_pct": 13.3,
+     "placebo_pct": 15.3,
+     "lift": 0.87
     },
     "todo": {
-     "n": 231,
-     "real_pct": 15.6,
-     "placebo_pct": 14.2,
-     "lift": 1.1
+     "n": 233,
+     "real_pct": 15.5,
+     "placebo_pct": 15.1,
+     "lift": 1.02
     },
     "antes_pct": 54.9,
-    "antes_pct_placebo": 53.7,
+    "antes_pct_placebo": 60.6,
     "antes_mediana_atr": 0.39,
     "pasa_mediana_atr": 0.35
    },
@@ -1020,73 +1020,73 @@
     "2022-2024": {
      "n": 144,
      "real_pct": 29.2,
-     "placebo_pct": 26.2,
-     "lift": 1.11
+     "placebo_pct": 27.3,
+     "lift": 1.07
     },
     "2025-2026": {
-     "n": 88,
-     "real_pct": 30.7,
-     "placebo_pct": 25.0,
-     "lift": 1.23
+     "n": 90,
+     "real_pct": 32.2,
+     "placebo_pct": 24.4,
+     "lift": 1.32
     },
     "todo": {
-     "n": 232,
-     "real_pct": 29.7,
-     "placebo_pct": 25.7,
+     "n": 234,
+     "real_pct": 30.3,
+     "placebo_pct": 26.2,
      "lift": 1.16
     },
-    "antes_pct": 44.8,
-    "antes_pct_placebo": 48.9,
+    "antes_pct": 44.2,
+    "antes_pct_placebo": 46.5,
     "antes_mediana_atr": 0.32,
-    "pasa_mediana_atr": 0.29
+    "pasa_mediana_atr": 0.28
    },
    "r50": {
     "con_nivel_pct": 100.0,
     "2022-2024": {
      "n": 144,
      "real_pct": 6.2,
-     "placebo_pct": 10.3,
-     "lift": 0.61
+     "placebo_pct": 10.6,
+     "lift": 0.59
     },
     "2025-2026": {
-     "n": 88,
-     "real_pct": 34.1,
-     "placebo_pct": 30.0,
-     "lift": 1.14
+     "n": 90,
+     "real_pct": 34.4,
+     "placebo_pct": 30.4,
+     "lift": 1.13
     },
     "todo": {
-     "n": 232,
-     "real_pct": 16.8,
-     "placebo_pct": 17.7,
-     "lift": 0.95
+     "n": 234,
+     "real_pct": 17.1,
+     "placebo_pct": 18.2,
+     "lift": 0.94
     },
     "antes_pct": 49.2,
-    "antes_pct_placebo": 54.2,
+    "antes_pct_placebo": 52.5,
     "antes_mediana_atr": 0.3,
-    "pasa_mediana_atr": 0.49
+    "pasa_mediana_atr": 0.48
    },
    "r10": {
     "con_nivel_pct": 100.0,
     "2022-2024": {
      "n": 144,
      "real_pct": 47.2,
-     "placebo_pct": 47.0,
-     "lift": 1.0
+     "placebo_pct": 49.9,
+     "lift": 0.95
     },
     "2025-2026": {
-     "n": 88,
-     "real_pct": 87.5,
-     "placebo_pct": 84.7,
+     "n": 90,
+     "real_pct": 87.8,
+     "placebo_pct": 85.2,
      "lift": 1.03
     },
     "todo": {
-     "n": 232,
-     "real_pct": 62.5,
-     "placebo_pct": 61.3,
-     "lift": 1.02
+     "n": 234,
+     "real_pct": 62.8,
+     "placebo_pct": 63.5,
+     "lift": 0.99
     },
     "antes_pct": 49.5,
-    "antes_pct_placebo": 49.0,
+    "antes_pct_placebo": 48.1,
     "antes_mediana_atr": 0.13,
     "pasa_mediana_atr": 0.15
    },
@@ -1095,24 +1095,24 @@
     "2022-2024": {
      "n": 144,
      "real_pct": 33.3,
-     "placebo_pct": 39.3,
-     "lift": 0.85
+     "placebo_pct": 40.9,
+     "lift": 0.82
     },
     "2025-2026": {
-     "n": 88,
-     "real_pct": 40.9,
-     "placebo_pct": 34.4,
-     "lift": 1.19
+     "n": 90,
+     "real_pct": 42.2,
+     "placebo_pct": 37.1,
+     "lift": 1.14
     },
     "todo": {
-     "n": 232,
-     "real_pct": 36.2,
-     "placebo_pct": 37.5,
-     "lift": 0.97
+     "n": 234,
+     "real_pct": 36.8,
+     "placebo_pct": 39.4,
+     "lift": 0.93
     },
     "antes_pct": 47.7,
-    "antes_pct_placebo": 46.5,
-    "antes_mediana_atr": 0.15,
+    "antes_pct_placebo": 46.0,
+    "antes_mediana_atr": 0.16,
     "pasa_mediana_atr": 0.21
    },
    "cualquiera": {
@@ -1120,87 +1120,87 @@
     "2022-2024": {
      "n": 144,
      "real_pct": 54.2,
-     "placebo_pct": 49.5,
-     "lift": 1.09
+     "placebo_pct": 51.4,
+     "lift": 1.05
     },
     "2025-2026": {
-     "n": 88,
-     "real_pct": 50.0,
-     "placebo_pct": 49.8,
-     "lift": 1.0
+     "n": 90,
+     "real_pct": 51.1,
+     "placebo_pct": 51.5,
+     "lift": 0.99
     },
     "todo": {
-     "n": 232,
-     "real_pct": 52.6,
-     "placebo_pct": 49.6,
-     "lift": 1.06
+     "n": 234,
+     "real_pct": 53.0,
+     "placebo_pct": 51.4,
+     "lift": 1.03
     },
-    "antes_pct": 50.0,
-    "antes_pct_placebo": 49.2,
+    "antes_pct": 49.5,
+    "antes_pct_placebo": 49.3,
     "antes_mediana_atr": 0.2,
     "pasa_mediana_atr": 0.21
    }
   },
   "fin_de_tramo": {
    "largo_atr_p50": 4.85,
-   "largo_atr_p75": 5.82,
+   "largo_atr_p75": 5.8,
    "ob": {
     "2022-2024": {
      "n": 104,
      "real_pct": 16.3,
-     "placebo_pct": 13.0,
-     "lift": 1.25
+     "placebo_pct": 11.8,
+     "lift": 1.39
     },
     "2025-2026": {
-     "n": 68,
-     "real_pct": 14.7,
-     "placebo_pct": 12.7,
-     "lift": 1.15
+     "n": 70,
+     "real_pct": 15.7,
+     "placebo_pct": 13.1,
+     "lift": 1.2
     },
     "todo": {
-     "n": 172,
-     "real_pct": 15.7,
-     "placebo_pct": 12.9,
-     "lift": 1.21
+     "n": 174,
+     "real_pct": 16.1,
+     "placebo_pct": 12.3,
+     "lift": 1.31
     }
    },
    "fvg": {
     "2022-2024": {
      "n": 91,
      "real_pct": 11.0,
-     "placebo_pct": 10.7,
-     "lift": 1.03
+     "placebo_pct": 11.2,
+     "lift": 0.98
     },
     "2025-2026": {
-     "n": 53,
-     "real_pct": 17.0,
-     "placebo_pct": 14.3,
-     "lift": 1.19
+     "n": 55,
+     "real_pct": 16.4,
+     "placebo_pct": 13.9,
+     "lift": 1.17
     },
     "todo": {
-     "n": 144,
-     "real_pct": 13.2,
-     "placebo_pct": 12.0,
-     "lift": 1.1
+     "n": 146,
+     "real_pct": 13.0,
+     "placebo_pct": 12.2,
+     "lift": 1.07
     }
    },
    "swing": {
     "2022-2024": {
      "n": 138,
      "real_pct": 24.6,
-     "placebo_pct": 27.5,
-     "lift": 0.9
+     "placebo_pct": 27.2,
+     "lift": 0.91
     },
     "2025-2026": {
-     "n": 83,
-     "real_pct": 27.7,
-     "placebo_pct": 27.6,
-     "lift": 1.0
+     "n": 85,
+     "real_pct": 28.2,
+     "placebo_pct": 28.7,
+     "lift": 0.98
     },
     "todo": {
-     "n": 221,
-     "real_pct": 25.8,
-     "placebo_pct": 27.5,
+     "n": 223,
+     "real_pct": 26.0,
+     "placebo_pct": 27.7,
      "lift": 0.94
     }
    },
@@ -1208,39 +1208,39 @@
     "2022-2024": {
      "n": 144,
      "real_pct": 11.1,
-     "placebo_pct": 10.6,
-     "lift": 1.05
+     "placebo_pct": 10.4,
+     "lift": 1.07
     },
     "2025-2026": {
-     "n": 88,
-     "real_pct": 8.0,
-     "placebo_pct": 11.1,
-     "lift": 0.71
+     "n": 90,
+     "real_pct": 7.8,
+     "placebo_pct": 11.4,
+     "lift": 0.68
     },
     "todo": {
-     "n": 232,
-     "real_pct": 9.9,
+     "n": 234,
+     "real_pct": 9.8,
      "placebo_pct": 10.8,
-     "lift": 0.92
+     "lift": 0.91
     }
    },
    "r50": {
     "2022-2024": {
      "n": 144,
      "real_pct": 11.8,
-     "placebo_pct": 10.1,
-     "lift": 1.17
+     "placebo_pct": 10.3,
+     "lift": 1.14
     },
     "2025-2026": {
-     "n": 88,
-     "real_pct": 42.0,
-     "placebo_pct": 33.8,
-     "lift": 1.24
+     "n": 90,
+     "real_pct": 42.2,
+     "placebo_pct": 33.6,
+     "lift": 1.26
     },
     "todo": {
-     "n": 232,
-     "real_pct": 23.3,
-     "placebo_pct": 19.1,
+     "n": 234,
+     "real_pct": 23.5,
+     "placebo_pct": 19.3,
      "lift": 1.22
     }
    },
@@ -1248,39 +1248,39 @@
     "2022-2024": {
      "n": 144,
      "real_pct": 57.6,
-     "placebo_pct": 52.1,
-     "lift": 1.11
+     "placebo_pct": 52.5,
+     "lift": 1.1
     },
     "2025-2026": {
-     "n": 88,
-     "real_pct": 93.2,
-     "placebo_pct": 91.7,
+     "n": 90,
+     "real_pct": 93.3,
+     "placebo_pct": 91.9,
      "lift": 1.02
     },
     "todo": {
-     "n": 232,
-     "real_pct": 71.1,
-     "placebo_pct": 67.1,
-     "lift": 1.06
+     "n": 234,
+     "real_pct": 71.4,
+     "placebo_pct": 67.6,
+     "lift": 1.05
     }
    },
    "cualquiera": {
     "2022-2024": {
      "n": 144,
      "real_pct": 47.2,
-     "placebo_pct": 46.1,
-     "lift": 1.02
+     "placebo_pct": 45.2,
+     "lift": 1.04
     },
     "2025-2026": {
-     "n": 88,
-     "real_pct": 46.6,
-     "placebo_pct": 46.1,
-     "lift": 1.01
+     "n": 90,
+     "real_pct": 46.7,
+     "placebo_pct": 47.2,
+     "lift": 0.99
     },
     "todo": {
-     "n": 232,
+     "n": 234,
      "real_pct": 47.0,
-     "placebo_pct": 46.1,
+     "placebo_pct": 46.0,
      "lift": 1.02
     }
    }

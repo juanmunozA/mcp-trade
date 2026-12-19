@@ -11,9 +11,9 @@
     "azar_pct": 33.7
    },
    "2025-2026": {
-    "n": 5347,
+    "n": 5454,
     "reacciona_pct": 39.6,
-    "rompe_pct": 60.4,
+    "rompe_pct": 60.3,
     "azar_pct": 33.2
    }
   },
@@ -25,9 +25,9 @@
     "azar_pct": 34.6
    },
    "2025-2026": {
-    "n": 3430,
-    "reacciona_pct": 40.7,
-    "rompe_pct": 59.2,
+    "n": 3489,
+    "reacciona_pct": 40.6,
+    "rompe_pct": 59.4,
     "azar_pct": 34.2
    }
   },
@@ -39,9 +39,9 @@
     "azar_pct": 32.1
    },
    "2025-2026": {
-    "n": 1917,
-    "reacciona_pct": 37.6,
-    "rompe_pct": 62.4,
+    "n": 1965,
+    "reacciona_pct": 38.0,
+    "rompe_pct": 62.0,
     "azar_pct": 31.6
    }
   },
@@ -53,7 +53,7 @@
     "azar_pct": 24.5
    },
    "2025-2026": {
-    "n": 3046,
+    "n": 3112,
     "reacciona_pct": 34.7,
     "rompe_pct": 65.3,
     "azar_pct": 24.6
@@ -67,10 +67,10 @@
     "azar_pct": 40.6
    },
    "2025-2026": {
-    "n": 1742,
-    "reacciona_pct": 43.2,
-    "rompe_pct": 56.8,
-    "azar_pct": 40.4
+    "n": 1771,
+    "reacciona_pct": 43.4,
+    "rompe_pct": 56.6,
+    "azar_pct": 40.5
    }
   },
   "FVG grande (>1 ATR)": {
@@ -81,9 +81,9 @@
     "azar_pct": 57.8
    },
    "2025-2026": {
-    "n": 559,
-    "reacciona_pct": 55.1,
-    "rompe_pct": 44.7,
+    "n": 571,
+    "reacciona_pct": 54.8,
+    "rompe_pct": 45.0,
     "azar_pct": 57.8
    }
   },
@@ -95,9 +95,9 @@
     "azar_pct": 38.3
    },
    "2025-2026": {
-    "n": 2351,
-    "reacciona_pct": 54.1,
-    "rompe_pct": 45.9,
+    "n": 2394,
+    "reacciona_pct": 54.2,
+    "rompe_pct": 45.8,
     "azar_pct": 37.6
    }
   },
@@ -109,7 +109,7 @@
     "azar_pct": 30.3
    },
    "2025-2026": {
-    "n": 2996,
+    "n": 3060,
     "reacciona_pct": 28.3,
     "rompe_pct": 71.7,
     "azar_pct": 29.8
@@ -123,9 +123,9 @@
     "azar_pct": 33.5
    },
    "2025-2026": {
-    "n": 4198,
-    "reacciona_pct": 39.1,
-    "rompe_pct": 60.9,
+    "n": 4282,
+    "reacciona_pct": 39.2,
+    "rompe_pct": 60.8,
     "azar_pct": 33.0
    }
   },
@@ -137,10 +137,10 @@
     "azar_pct": 34.0
    },
    "2025-2026": {
-    "n": 826,
-    "reacciona_pct": 41.4,
-    "rompe_pct": 58.6,
-    "azar_pct": 33.5
+    "n": 844,
+    "reacciona_pct": 41.1,
+    "rompe_pct": 58.9,
+    "azar_pct": 33.4
    }
   },
   "FVG vuelve en >12 h": {
@@ -151,10 +151,10 @@
     "azar_pct": 35.2
    },
    "2025-2026": {
-    "n": 323,
-    "reacciona_pct": 41.8,
-    "rompe_pct": 58.2,
-    "azar_pct": 35.6
+    "n": 328,
+    "reacciona_pct": 42.1,
+    "rompe_pct": 57.9,
+    "azar_pct": 35.5
    }
   },
   "IFVG (hueco roto, retesteado)": {
@@ -165,9 +165,9 @@
     "azar_pct": 32.1
    },
    "2025-2026": {
-    "n": 3092,
-    "reacciona_pct": 37.7,
-    "rompe_pct": 62.3,
+    "n": 3155,
+    "reacciona_pct": 37.5,
+    "rompe_pct": 62.5,
     "azar_pct": 31.8
    }
   },
@@ -179,7 +179,7 @@
     "azar_pct": 33.2
    },
    "2025-2026": {
-    "n": 1017,
+    "n": 1035,
     "reacciona_pct": 42.4,
     "rompe_pct": 57.6,
     "azar_pct": 33.5
@@ -193,10 +193,10 @@
     "azar_pct": 34.9
    },
    "2025-2026": {
-    "n": 751,
-    "reacciona_pct": 37.7,
-    "rompe_pct": 62.3,
-    "azar_pct": 33.9
+    "n": 760,
+    "reacciona_pct": 37.5,
+    "rompe_pct": 62.5,
+    "azar_pct": 34.0
    }
   },
   "FVG tocado en NY AM 07-10": {
@@ -207,10 +207,10 @@
     "azar_pct": 36.2
    },
    "2025-2026": {
-    "n": 941,
-    "reacciona_pct": 40.1,
-    "rompe_pct": 59.8,
-    "azar_pct": 34.7
+    "n": 966,
+    "reacciona_pct": 40.3,
+    "rompe_pct": 59.6,
+    "azar_pct": 34.6
    }
   },
   "FVG tocado en London Close 10-12": {
@@ -221,7 +221,7 @@
     "azar_pct": 36.6
    },
    "2025-2026": {
-    "n": 502,
+    "n": 511,
     "reacciona_pct": 43.4,
     "rompe_pct": 56.6,
     "azar_pct": 35.6
@@ -235,7 +235,7 @@
     "azar_pct": 30.4
    },
    "2025-2026": {
-    "n": 476,
+    "n": 489,
     "reacciona_pct": 37.8,
     "rompe_pct": 62.2,
     "azar_pct": 31.4
@@ -252,10 +252,10 @@
     "ruptura_sigue_pct": 47.0
    },
    "2025-2026": {
-    "n": 1904,
+    "n": 1942,
     "rechaza_pct": 24.2,
     "rompe_pct": 75.8,
-    "ruptura_sigue_pct": 46.9
+    "ruptura_sigue_pct": 46.6
    }
   },
   "relativo": {
@@ -266,10 +266,10 @@
     "ruptura_sigue_pct": 40.6
    },
    "2025-2026": {
-    "n": 10884,
+    "n": 11117,
     "rechaza_pct": 22.7,
     "rompe_pct": 77.3,
-    "ruptura_sigue_pct": 42.5
+    "ruptura_sigue_pct": 42.4
    }
   }
  },
@@ -282,7 +282,7 @@
     "azar_pct": 44.9
    },
    "2025-2026": {
-    "n": 3902,
+    "n": 3990,
     "reacciona_pct": 46.3,
     "rompe_pct": 53.7,
     "azar_pct": 45.0
@@ -296,9 +296,9 @@
     "azar_pct": 45.6
    },
    "2025-2026": {
-    "n": 1307,
-    "reacciona_pct": 48.0,
-    "rompe_pct": 52.0,
+    "n": 1335,
+    "reacciona_pct": 48.1,
+    "rompe_pct": 51.9,
     "azar_pct": 45.7
    }
   },
@@ -310,9 +310,9 @@
     "azar_pct": 44.7
    },
    "2025-2026": {
-    "n": 2595,
-    "reacciona_pct": 45.4,
-    "rompe_pct": 54.6,
+    "n": 2655,
+    "reacciona_pct": 45.3,
+    "rompe_pct": 54.7,
     "azar_pct": 44.6
    }
   },
@@ -324,9 +324,9 @@
     "azar_pct": 45.4
    },
    "2025-2026": {
-    "n": 2507,
-    "reacciona_pct": 46.2,
-    "rompe_pct": 53.8,
+    "n": 2570,
+    "reacciona_pct": 46.1,
+    "rompe_pct": 53.9,
     "azar_pct": 45.3
    }
   },
@@ -338,10 +338,10 @@
     "azar_pct": 44.1
    },
    "2025-2026": {
-    "n": 1395,
-    "reacciona_pct": 46.5,
-    "rompe_pct": 53.5,
-    "azar_pct": 44.4
+    "n": 1420,
+    "reacciona_pct": 46.6,
+    "rompe_pct": 53.4,
+    "azar_pct": 44.3
    }
   },
   "OB primer toque se queda en el borde": {
@@ -352,9 +352,9 @@
     "azar_pct": 47.0
    },
    "2025-2026": {
-    "n": 2270,
-    "reacciona_pct": 57.7,
-    "rompe_pct": 42.3,
+    "n": 2323,
+    "reacciona_pct": 57.8,
+    "rompe_pct": 42.2,
     "azar_pct": 47.2
    }
   },
@@ -366,9 +366,9 @@
     "azar_pct": 42.1
    },
    "2025-2026": {
-    "n": 1632,
-    "reacciona_pct": 30.5,
-    "rompe_pct": 69.5,
+    "n": 1667,
+    "reacciona_pct": 30.2,
+    "rompe_pct": 69.8,
     "azar_pct": 41.9
    }
   },
@@ -380,9 +380,9 @@
     "azar_pct": 48.1
    },
    "2025-2026": {
-    "n": 790,
-    "reacciona_pct": 58.6,
-    "rompe_pct": 41.4,
+    "n": 806,
+    "reacciona_pct": 58.7,
+    "rompe_pct": 41.3,
     "azar_pct": 48.5
    }
   }

@@ -1,2059 +1,163 @@
 {
- "medido": "2026-12-11",
+ "medido": "2026-12-17",
  "giro_atr": 3.0,
  "resumen": {
   "dias": 90,
-  "giros": 1132,
+  "giros": 1124,
   "mide_atr_mediana": 5.1,
-  "en_extremo_2h_pct": 74.3,
+  "en_extremo_2h_pct": 74.7,
   "avisados_pct": 0.0,
   "ut_tarde_atr_mediana": 1.91,
   "ut_pierde_pct_mediana": 37.0,
   "rasgos": {
    "mecha75": {
-    "en_giros_pct": 48.2,
+    "en_giros_pct": 48.6,
     "en_toques_pct": 21.0,
-    "veces": 2.29
+    "veces": 2.31
    },
    "mecha60": {
-    "en_giros_pct": 66.0,
+    "en_giros_pct": 66.4,
     "en_toques_pct": 31.9,
-    "veces": 2.07
+    "veces": 2.08
    },
    "cierra_a_favor": {
-    "en_giros_pct": 61.6,
+    "en_giros_pct": 61.7,
     "en_toques_pct": 30.7,
     "veces": 2.01
    },
    "vol_2x": {
-    "en_giros_pct": 7.8,
-    "en_toques_pct": 4.2,
-    "veces": 1.87
-   },
-   "vela_grande": {
-    "en_giros_pct": 35.9,
-    "en_toques_pct": 23.2,
-    "veces": 1.55
+    "en_giros_pct": 7.7,
+    "en_toques_pct": 4.1,
+    "veces": 1.89
    },
    "recupera": {
-    "en_giros_pct": 59.7,
+    "en_giros_pct": 59.4,
     "en_toques_pct": 38.7,
     "veces": 1.54
    },
-   "ny_am": {
-    "en_giros_pct": 25.3,
-    "en_toques_pct": 19.8,
-    "veces": 1.28
+   "vela_grande": {
+    "en_giros_pct": 35.4,
+    "en_toques_pct": 23.1,
+    "veces": 1.53
    },
    "fvg_m15": {
-    "en_giros_pct": 6.8,
+    "en_giros_pct": 7.0,
     "en_toques_pct": 5.3,
-    "veces": 1.28
-   },
-   "ob_h1": {
-    "en_giros_pct": 3.8,
-    "en_toques_pct": 3.1,
-    "veces": 1.23
-   },
-   "rsi_medio": {
-    "en_giros_pct": 60.4,
-    "en_toques_pct": 49.6,
-    "veces": 1.22
+    "veces": 1.33
    },
    "ob_m15": {
-    "en_giros_pct": 8.3,
-    "en_toques_pct": 6.8,
-    "veces": 1.22
+    "en_giros_pct": 9.0,
+    "en_toques_pct": 6.9,
+    "veces": 1.31
+   },
+   "ny_am": {
+    "en_giros_pct": 25.1,
+    "en_toques_pct": 19.7,
+    "veces": 1.28
+   },
+   "rsi_medio": {
+    "en_giros_pct": 60.2,
+    "en_toques_pct": 49.6,
+    "veces": 1.21
+   },
+   "ob_h1": {
+    "en_giros_pct": 3.7,
+    "en_toques_pct": 3.1,
+    "veces": 1.19
    },
    "fvg_h1": {
     "en_giros_pct": 4.8,
-    "en_toques_pct": 4.2,
-    "veces": 1.13
+    "en_toques_pct": 4.1,
+    "veces": 1.16
    },
    "tres_en_contra": {
-    "en_giros_pct": 37.3,
+    "en_giros_pct": 37.7,
     "en_toques_pct": 33.5,
-    "veces": 1.11
+    "veces": 1.13
    },
    "barrida_dia": {
-    "en_giros_pct": 20.8,
+    "en_giros_pct": 20.7,
     "en_toques_pct": 19.2,
     "veces": 1.08
    },
-   "h4_a_favor": {
-    "en_giros_pct": 48.4,
-    "en_toques_pct": 45.0,
-    "veces": 1.08
-   },
    "barrida_4h": {
-    "en_giros_pct": 56.0,
+    "en_giros_pct": 56.2,
     "en_toques_pct": 52.4,
     "veces": 1.07
    },
-   "ema200_a_favor": {
-    "en_giros_pct": 24.5,
-    "en_toques_pct": 23.3,
-    "veces": 1.05
+   "h4_a_favor": {
+    "en_giros_pct": 48.1,
+    "en_toques_pct": 44.9,
+    "veces": 1.07
    },
    "asia": {
-    "en_giros_pct": 38.8,
+    "en_giros_pct": 38.6,
     "en_toques_pct": 36.8,
     "veces": 1.05
    },
+   "ema200_a_favor": {
+    "en_giros_pct": 24.3,
+    "en_toques_pct": 23.3,
+    "veces": 1.04
+   },
    "extremo_dia": {
-    "en_giros_pct": 47.6,
+    "en_giros_pct": 47.1,
     "en_toques_pct": 46.3,
-    "veces": 1.03
-   },
-   "h1_h4_a_favor": {
-    "en_giros_pct": 32.7,
-    "en_toques_pct": 32.3,
-    "veces": 1.01
-   },
-   "h1_a_favor": {
-    "en_giros_pct": 40.3,
-    "en_toques_pct": 40.5,
-    "veces": 1.0
+    "veces": 1.02
    },
    "ext_3atr": {
-    "en_giros_pct": 34.5,
+    "en_giros_pct": 35.1,
     "en_toques_pct": 35.4,
+    "veces": 0.99
+   },
+   "h1_h4_a_favor": {
+    "en_giros_pct": 31.4,
+    "en_toques_pct": 32.2,
+    "veces": 0.98
+   },
+   "h1_a_favor": {
+    "en_giros_pct": 39.4,
+    "en_toques_pct": 40.6,
     "veces": 0.97
    },
+   "londres": {
+    "en_giros_pct": 19.9,
+    "en_toques_pct": 21.0,
+    "veces": 0.95
+   },
    "ext_2atr": {
-    "en_giros_pct": 53.5,
+    "en_giros_pct": 53.6,
     "en_toques_pct": 56.7,
     "veces": 0.94
    },
-   "londres": {
-    "en_giros_pct": 18.9,
-    "en_toques_pct": 20.9,
-    "veces": 0.9
-   },
    "ut_en_contra": {
-    "en_giros_pct": 84.9,
+    "en_giros_pct": 84.8,
     "en_toques_pct": 95.6,
     "veces": 0.89
    },
-   "ny_pm": {
-    "en_giros_pct": 17.0,
-    "en_toques_pct": 22.5,
-    "veces": 0.76
-   },
    "rsi_extremo": {
-    "en_giros_pct": 8.0,
-    "en_toques_pct": 10.6,
-    "veces": 0.75
+    "en_giros_pct": 8.1,
+    "en_toques_pct": 10.5,
+    "veces": 0.77
+   },
+   "ny_pm": {
+    "en_giros_pct": 16.4,
+    "en_toques_pct": 22.5,
+    "veces": 0.73
    },
    "vol_bajo": {
     "en_giros_pct": 4.2,
-    "en_toques_pct": 6.7,
-    "veces": 0.62
+    "en_toques_pct": 6.6,
+    "veces": 0.63
    },
    "doble": {
-    "en_giros_pct": 6.7,
+    "en_giros_pct": 6.3,
     "en_toques_pct": 12.6,
-    "veces": 0.53
+    "veces": 0.5
    }
   }
  },
  "dias": {
-  "2026-08-05": [
-   {
-    "hora_ny": "16:20",
-    "lado": "suelo",
-    "precio": 4074.82,
-    "atr": 2.77,
-    "mide_atr": 4.0,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "cierra_a_favor",
-     "rsi_medio",
-     "vol_bajo",
-     "tres_en_contra",
-     "ut_en_contra",
-     "ext_2atr",
-     "ema200_a_favor",
-     "ny_pm",
-     "h1_a_favor",
-     "h4_a_favor",
-     "h1_h4_a_favor"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 8,
-     "atr": 1.23
-    }
-   },
-   {
-    "hora_ny": "18:40",
-    "lado": "techo",
-    "precio": 4085.89,
-    "atr": 2.31,
-    "mide_atr": 8.8,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "cierra_a_favor",
-     "recupera",
-     "rsi_medio",
-     "tres_en_contra",
-     "ut_en_contra",
-     "ext_2atr",
-     "ext_3atr",
-     "asia"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 2,
-     "atr": 2.01
-    }
-   },
-   {
-    "hora_ny": "19:25",
-    "lado": "suelo",
-    "precio": 4065.56,
-    "atr": 3.24,
-    "mide_atr": 35.2,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "cierra_a_favor",
-     "tres_en_contra",
-     "ut_en_contra",
-     "asia",
-     "h1_a_favor",
-     "h4_a_favor",
-     "h1_h4_a_favor"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 4,
-     "atr": 1.9
-    }
-   },
-   {
-    "hora_ny": "03:00",
-    "lado": "techo",
-    "precio": 4179.5,
-    "atr": 5.72,
-    "mide_atr": 5.1,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "mecha75",
-     "cierra_a_favor",
-     "recupera",
-     "barrida_4h",
-     "barrida_dia",
-     "rsi_medio",
-     "vela_grande",
-     "londres",
-     "extremo_dia"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 0,
-     "atr": 1.5
-    }
-   },
-   {
-    "hora_ny": "06:15",
-    "lado": "suelo",
-    "precio": 4150.31,
-    "atr": 3.92,
-    "mide_atr": 16.1,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "mecha75",
-     "cierra_a_favor",
-     "recupera",
-     "barrida_4h",
-     "rsi_medio",
-     "ema200_a_favor",
-     "londres",
-     "h1_a_favor",
-     "h4_a_favor",
-     "h1_h4_a_favor"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 0,
-     "atr": 1.44
-    }
-   },
-   {
-    "hora_ny": "08:20",
-    "lado": "techo",
-    "precio": 4213.44,
-    "atr": 5.25,
-    "mide_atr": 5.7,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "barrida_4h",
-     "barrida_dia",
-     "rsi_extremo",
-     "vela_grande",
-     "ut_en_contra",
-     "ext_2atr",
-     "ext_3atr",
-     "ny_am",
-     "extremo_dia"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 1,
-     "atr": 1.56
-    }
-   },
-   {
-    "hora_ny": "08:55",
-    "lado": "suelo",
-    "precio": 4183.24,
-    "atr": 5.89,
-    "mide_atr": 13.9,
-    "en_extremo_2h": false,
-    "rasgos": [],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 1,
-     "atr": 1.82
-    }
-   },
-   {
-    "hora_ny": "11:25",
-    "lado": "techo",
-    "precio": 4265.18,
-    "atr": 8.79,
-    "mide_atr": 4.6,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "mecha75",
-     "cierra_a_favor",
-     "recupera",
-     "barrida_4h",
-     "barrida_dia",
-     "ut_en_contra",
-     "ny_pm",
-     "extremo_dia"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 4,
-     "atr": 1.72
-    }
-   },
-   {
-    "hora_ny": "12:05",
-    "lado": "suelo",
-    "precio": 4224.84,
-    "atr": 8.44,
-    "mide_atr": 5.1,
-    "en_extremo_2h": false,
-    "rasgos": [],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 0,
-     "atr": 1.25
-    }
-   },
-   {
-    "hora_ny": "14:20",
-    "lado": "techo",
-    "precio": 4267.71,
-    "atr": 5.34,
-    "mide_atr": 4.7,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "barrida_4h",
-     "barrida_dia",
-     "vela_grande",
-     "ut_en_contra",
-     "ext_2atr",
-     "ext_3atr",
-     "ny_pm",
-     "extremo_dia"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 2,
-     "atr": 2.31
-    }
-   }
-  ],
-  "2026-08-06": [
-   {
-    "hora_ny": "16:55",
-    "lado": "suelo",
-    "precio": 4242.79,
-    "atr": 3.12,
-    "mide_atr": 12.5,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "mecha75",
-     "cierra_a_favor",
-     "recupera",
-     "rsi_medio",
-     "vol_bajo",
-     "ut_en_contra",
-     "ext_2atr",
-     "ema200_a_favor",
-     "ny_pm",
-     "ob_m15",
-     "h1_a_favor",
-     "h4_a_favor",
-     "h1_h4_a_favor"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 1,
-     "atr": 1.98
-    }
-   },
-   {
-    "hora_ny": "19:40",
-    "lado": "techo",
-    "precio": 4281.98,
-    "atr": 4.23,
-    "mide_atr": 4.1,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "barrida_4h",
-     "barrida_dia",
-     "rsi_extremo",
-     "tres_en_contra",
-     "ut_en_contra",
-     "ext_2atr",
-     "ext_3atr",
-     "asia",
-     "extremo_dia"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 1,
-     "atr": 1.69
-    }
-   },
-   {
-    "hora_ny": "20:10",
-    "lado": "suelo",
-    "precio": 4264.59,
-    "atr": 5.87,
-    "mide_atr": 6.5,
-    "en_extremo_2h": false,
-    "rasgos": [],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 1,
-     "atr": 1.7
-    }
-   },
-   {
-    "hora_ny": "21:00",
-    "lado": "techo",
-    "precio": 4302.72,
-    "atr": 7.59,
-    "mide_atr": 3.9,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "mecha75",
-     "cierra_a_favor",
-     "recupera",
-     "barrida_4h",
-     "barrida_dia",
-     "ut_en_contra",
-     "ext_2atr",
-     "asia",
-     "extremo_dia"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 2,
-     "atr": 2.34
-    }
-   },
-   {
-    "hora_ny": "21:20",
-    "lado": "suelo",
-    "precio": 4272.97,
-    "atr": 8.57,
-    "mide_atr": 3.6,
-    "en_extremo_2h": false,
-    "rasgos": [],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 3,
-     "atr": 2.27
-    }
-   },
-   {
-    "hora_ny": "22:05",
-    "lado": "techo",
-    "precio": 4304.09,
-    "atr": 9.17,
-    "mide_atr": 6.2,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "recupera",
-     "doble",
-     "barrida_4h",
-     "barrida_dia",
-     "rsi_medio",
-     "ut_en_contra",
-     "asia",
-     "extremo_dia"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 5,
-     "atr": 1.98
-    }
-   },
-   {
-    "hora_ny": "01:30",
-    "lado": "suelo",
-    "precio": 4247.28,
-    "atr": 4.58,
-    "mide_atr": 4.7,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "mecha75",
-     "cierra_a_favor",
-     "recupera",
-     "barrida_4h",
-     "rsi_medio",
-     "vela_grande",
-     "tres_en_contra",
-     "ut_en_contra",
-     "ext_2atr",
-     "ema200_a_favor",
-     "asia",
-     "ob_h1",
-     "h1_a_favor",
-     "h4_a_favor",
-     "h1_h4_a_favor"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 1,
-     "atr": 3.19
-    }
-   },
-   {
-    "hora_ny": "01:50",
-    "lado": "techo",
-    "precio": 4268.62,
-    "atr": 4.74,
-    "mide_atr": 4.0,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "mecha75",
-     "cierra_a_favor",
-     "rsi_medio",
-     "tres_en_contra",
-     "londres",
-     "extremo_dia"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 3,
-     "atr": 1.24
-    }
-   },
-   {
-    "hora_ny": "02:40",
-    "lado": "suelo",
-    "precio": 4249.44,
-    "atr": 4.69,
-    "mide_atr": 7.5,
-    "en_extremo_2h": false,
-    "rasgos": [],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 5,
-     "atr": 2.15
-    }
-   },
-   {
-    "hora_ny": "05:20",
-    "lado": "techo",
-    "precio": 4284.79,
-    "atr": 4.51,
-    "mide_atr": 7.0,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "mecha75",
-     "cierra_a_favor",
-     "rsi_medio",
-     "londres",
-     "extremo_dia"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 2,
-     "atr": 1.3
-    }
-   },
-   {
-    "hora_ny": "08:15",
-    "lado": "suelo",
-    "precio": 4253.36,
-    "atr": 4.57,
-    "mide_atr": 3.8,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "mecha75",
-     "cierra_a_favor",
-     "recupera",
-     "barrida_4h",
-     "rsi_medio",
-     "ut_en_contra",
-     "ema200_a_favor",
-     "ny_am",
-     "h1_a_favor",
-     "h4_a_favor",
-     "h1_h4_a_favor"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 2,
-     "atr": 1.77
-    }
-   },
-   {
-    "hora_ny": "08:35",
-    "lado": "techo",
-    "precio": 4270.76,
-    "atr": 5.13,
-    "mide_atr": 7.8,
-    "en_extremo_2h": false,
-    "rasgos": [],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 2,
-     "atr": 2.93
-    }
-   },
-   {
-    "hora_ny": "09:10",
-    "lado": "suelo",
-    "precio": 4230.77,
-    "atr": 6.96,
-    "mide_atr": 6.4,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "mecha75",
-     "cierra_a_favor",
-     "recupera",
-     "barrida_4h",
-     "ut_en_contra",
-     "ext_2atr",
-     "ext_3atr",
-     "ny_am",
-     "h1_a_favor",
-     "h4_a_favor",
-     "h1_h4_a_favor"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 1,
-     "atr": 1.95
-    }
-   },
-   {
-    "hora_ny": "10:10",
-    "lado": "techo",
-    "precio": 4275.27,
-    "atr": 7.75,
-    "mide_atr": 6.7,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "recupera",
-     "doble",
-     "barrida_4h",
-     "rsi_medio",
-     "ut_en_contra",
-     "ext_2atr",
-     "ext_3atr",
-     "ny_am"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 7,
-     "atr": 1.27
-    }
-   },
-   {
-    "hora_ny": "12:25",
-    "lado": "suelo",
-    "precio": 4223.5,
-    "atr": 7.34,
-    "mide_atr": 3.8,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "mecha75",
-     "cierra_a_favor",
-     "recupera",
-     "barrida_4h",
-     "barrida_dia",
-     "tres_en_contra",
-     "ut_en_contra",
-     "ny_pm",
-     "h1_a_favor",
-     "h4_a_favor",
-     "h1_h4_a_favor",
-     "extremo_dia"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 1,
-     "atr": 1.19
-    }
-   },
-   {
-    "hora_ny": "15:10",
-    "lado": "techo",
-    "precio": 4251.29,
-    "atr": 3.73,
-    "mide_atr": 4.9,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "mecha75",
-     "cierra_a_favor",
-     "recupera",
-     "rsi_medio",
-     "tres_en_contra",
-     "ut_en_contra",
-     "ema200_a_favor",
-     "ny_pm"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 2,
-     "atr": 2.95
-    }
-   },
-   {
-    "hora_ny": "15:40",
-    "lado": "suelo",
-    "precio": 4233.09,
-    "atr": 4.01,
-    "mide_atr": 4.4,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "rsi_medio",
-     "ut_en_contra",
-     "ny_pm",
-     "h1_a_favor",
-     "h4_a_favor",
-     "h1_h4_a_favor",
-     "extremo_dia"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 2,
-     "atr": 3.48
-    }
-   },
-   {
-    "hora_ny": "15:50",
-    "lado": "techo",
-    "precio": 4250.67,
-    "atr": 4.68,
-    "mide_atr": 3.4,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "doble",
-     "rsi_medio",
-     "vela_grande",
-     "ut_en_contra",
-     "ema200_a_favor",
-     "ny_pm"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 6,
-     "atr": 1.76
-    }
-   }
-  ],
-  "2026-08-07": [
-   {
-    "hora_ny": "18:00",
-    "lado": "suelo",
-    "precio": 4228.24,
-    "atr": 4.49,
-    "mide_atr": 5.6,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "recupera",
-     "barrida_4h",
-     "rsi_medio",
-     "vol_bajo",
-     "vela_grande",
-     "ut_en_contra",
-     "asia",
-     "h1_a_favor",
-     "h4_a_favor",
-     "h1_h4_a_favor",
-     "extremo_dia"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 3,
-     "atr": 2.86
-    }
-   },
-   {
-    "hora_ny": "19:55",
-    "lado": "techo",
-    "precio": 4253.24,
-    "atr": 2.88,
-    "mide_atr": 8.2,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "cierra_a_favor",
-     "rsi_medio",
-     "vol_2x",
-     "vela_grande",
-     "tres_en_contra",
-     "ut_en_contra",
-     "ext_2atr",
-     "ext_3atr",
-     "asia"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 2,
-     "atr": 1.33
-    }
-   },
-   {
-    "hora_ny": "20:55",
-    "lado": "suelo",
-    "precio": 4229.73,
-    "atr": 4.09,
-    "mide_atr": 7.8,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "recupera",
-     "doble",
-     "rsi_medio",
-     "ut_en_contra",
-     "asia",
-     "h1_a_favor",
-     "h4_a_favor",
-     "h1_h4_a_favor",
-     "extremo_dia"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 1,
-     "atr": 2.92
-    }
-   },
-   {
-    "hora_ny": "22:30",
-    "lado": "techo",
-    "precio": 4261.63,
-    "atr": 4.66,
-    "mide_atr": 3.1,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "mecha75",
-     "cierra_a_favor",
-     "recupera",
-     "barrida_4h",
-     "rsi_medio",
-     "ut_en_contra",
-     "ext_2atr",
-     "ext_3atr",
-     "asia"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 1,
-     "atr": 1.87
-    }
-   },
-   {
-    "hora_ny": "22:45",
-    "lado": "suelo",
-    "precio": 4247.14,
-    "atr": 4.76,
-    "mide_atr": 10.9,
-    "en_extremo_2h": false,
-    "rasgos": [],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 3,
-     "atr": 2.35
-    }
-   },
-   {
-    "hora_ny": "02:55",
-    "lado": "techo",
-    "precio": 4298.82,
-    "atr": 5.19,
-    "mide_atr": 3.0,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "barrida_4h",
-     "barrida_dia",
-     "ut_en_contra",
-     "ext_2atr",
-     "ext_3atr",
-     "londres",
-     "extremo_dia"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 2,
-     "atr": 1.43
-    }
-   },
-   {
-    "hora_ny": "03:45",
-    "lado": "suelo",
-    "precio": 4283.0,
-    "atr": 4.48,
-    "mide_atr": 10.0,
-    "en_extremo_2h": false,
-    "rasgos": [],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 2,
-     "atr": 1.59
-    }
-   },
-   {
-    "hora_ny": "07:30",
-    "lado": "techo",
-    "precio": 4327.76,
-    "atr": 4.4,
-    "mide_atr": 6.1,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "mecha75",
-     "cierra_a_favor",
-     "recupera",
-     "barrida_4h",
-     "barrida_dia",
-     "rsi_medio",
-     "tres_en_contra",
-     "ut_en_contra",
-     "ny_am",
-     "extremo_dia"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 5,
-     "atr": 1.48
-    }
-   },
-   {
-    "hora_ny": "08:25",
-    "lado": "suelo",
-    "precio": 4300.82,
-    "atr": 5.69,
-    "mide_atr": 12.5,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "rsi_medio",
-     "vela_grande",
-     "tres_en_contra",
-     "ut_en_contra",
-     "ext_2atr",
-     "ext_3atr",
-     "ema200_a_favor",
-     "ny_am",
-     "fvg_h1",
-     "ob_m15",
-     "h1_a_favor",
-     "h4_a_favor",
-     "h1_h4_a_favor"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 1,
-     "atr": 10.38
-    }
-   },
-   {
-    "hora_ny": "08:45",
-    "lado": "techo",
-    "precio": 4371.91,
-    "atr": 9.3,
-    "mide_atr": 3.5,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "mecha75",
-     "cierra_a_favor",
-     "rsi_extremo",
-     "tres_en_contra",
-     "ut_en_contra",
-     "ny_am",
-     "extremo_dia"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 3,
-     "atr": 2.62
-    }
-   },
-   {
-    "hora_ny": "09:15",
-    "lado": "suelo",
-    "precio": 4339.22,
-    "atr": 9.25,
-    "mide_atr": 3.1,
-    "en_extremo_2h": false,
-    "rasgos": [],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 4,
-     "atr": 2.76
-    }
-   },
-   {
-    "hora_ny": "09:40",
-    "lado": "techo",
-    "precio": 4367.88,
-    "atr": 9.51,
-    "mide_atr": 4.2,
-    "en_extremo_2h": false,
-    "rasgos": [],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 1,
-     "atr": 1.5
-    }
-   },
-   {
-    "hora_ny": "10:10",
-    "lado": "suelo",
-    "precio": 4327.53,
-    "atr": 10.1,
-    "mide_atr": 3.1,
-    "en_extremo_2h": false,
-    "rasgos": [],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 1,
-     "atr": 1.83
-    }
-   },
-   {
-    "hora_ny": "11:20",
-    "lado": "techo",
-    "precio": 4358.41,
-    "atr": 8.14,
-    "mide_atr": 3.8,
-    "en_extremo_2h": false,
-    "rasgos": [],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 6,
-     "atr": 1.89
-    }
-   },
-   {
-    "hora_ny": "13:00",
-    "lado": "suelo",
-    "precio": 4327.89,
-    "atr": 6.53,
-    "mide_atr": 3.4,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "mecha75",
-     "cierra_a_favor",
-     "recupera",
-     "rsi_medio",
-     "ut_en_contra",
-     "ext_2atr",
-     "ema200_a_favor",
-     "ny_pm",
-     "h1_a_favor",
-     "h4_a_favor",
-     "h1_h4_a_favor"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 1,
-     "atr": 1.19
-    }
-   },
-   {
-    "hora_ny": "15:20",
-    "lado": "techo",
-    "precio": 4350.34,
-    "atr": 4.54,
-    "mide_atr": 3.1,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "recupera",
-     "ut_en_contra",
-     "ext_2atr",
-     "ny_pm",
-     "extremo_dia"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 6,
-     "atr": 1.58
-    }
-   }
-  ],
-  "2026-08-10": [
-   {
-    "hora_ny": "18:00",
-    "lado": "suelo",
-    "precio": 4331.96,
-    "atr": 4.28,
-    "mide_atr": 4.2,
-    "en_extremo_2h": false,
-    "rasgos": [],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 24,
-     "atr": 2.06
-    }
-   },
-   {
-    "hora_ny": "19:20",
-    "lado": "techo",
-    "precio": 4349.11,
-    "atr": 3.72,
-    "mide_atr": 4.6,
-    "en_extremo_2h": false,
-    "rasgos": [],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 2,
-     "atr": 2.04
-    }
-   },
-   {
-    "hora_ny": "19:55",
-    "lado": "suelo",
-    "precio": 4332.16,
-    "atr": 3.85,
-    "mide_atr": 3.9,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "doble",
-     "vol_2x",
-     "vela_grande",
-     "tres_en_contra",
-     "ut_en_contra",
-     "ext_2atr",
-     "ema200_a_favor",
-     "asia",
-     "h1_a_favor",
-     "h4_a_favor",
-     "h1_h4_a_favor"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 1,
-     "atr": 2.23
-    }
-   },
-   {
-    "hora_ny": "20:10",
-    "lado": "techo",
-    "precio": 4347.05,
-    "atr": 4.33,
-    "mide_atr": 7.8,
-    "en_extremo_2h": false,
-    "rasgos": [],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 3,
-     "atr": 2.15
-    }
-   },
-   {
-    "hora_ny": "21:40",
-    "lado": "suelo",
-    "precio": 4313.33,
-    "atr": 5.33,
-    "mide_atr": 9.1,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "mecha75",
-     "cierra_a_favor",
-     "recupera",
-     "barrida_4h",
-     "ut_en_contra",
-     "ext_2atr",
-     "ext_3atr",
-     "asia",
-     "h1_a_favor",
-     "h4_a_favor",
-     "h1_h4_a_favor"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 3,
-     "atr": 1.71
-    }
-   },
-   {
-    "hora_ny": "03:45",
-    "lado": "techo",
-    "precio": 4362.06,
-    "atr": 4.67,
-    "mide_atr": 7.1,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "mecha75",
-     "cierra_a_favor",
-     "recupera",
-     "barrida_4h",
-     "rsi_medio",
-     "ut_en_contra",
-     "londres",
-     "extremo_dia"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 4,
-     "atr": 2.03
-    }
-   },
-   {
-    "hora_ny": "07:15",
-    "lado": "suelo",
-    "precio": 4329.01,
-    "atr": 2.97,
-    "mide_atr": 3.5,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "mecha75",
-     "cierra_a_favor",
-     "vela_grande",
-     "tres_en_contra",
-     "ny_am",
-     "ob_h1",
-     "h1_a_favor",
-     "h4_a_favor",
-     "h1_h4_a_favor"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 1,
-     "atr": 1.43
-    }
-   },
-   {
-    "hora_ny": "07:35",
-    "lado": "techo",
-    "precio": 4339.44,
-    "atr": 3.27,
-    "mide_atr": 4.7,
-    "en_extremo_2h": false,
-    "rasgos": [],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 2,
-     "atr": 1.99
-    }
-   },
-   {
-    "hora_ny": "08:25",
-    "lado": "suelo",
-    "precio": 4324.19,
-    "atr": 3.69,
-    "mide_atr": 4.3,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "mecha75",
-     "cierra_a_favor",
-     "recupera",
-     "barrida_4h",
-     "tres_en_contra",
-     "ut_en_contra",
-     "ext_2atr",
-     "ny_am",
-     "h1_a_favor",
-     "h4_a_favor",
-     "h1_h4_a_favor"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 2,
-     "atr": 1.93
-    }
-   },
-   {
-    "hora_ny": "09:35",
-    "lado": "techo",
-    "precio": 4340.03,
-    "atr": 4.64,
-    "mide_atr": 5.0,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "recupera",
-     "rsi_medio",
-     "ut_en_contra",
-     "ny_am"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 1,
-     "atr": 1.94
-    }
-   },
-   {
-    "hora_ny": "09:55",
-    "lado": "suelo",
-    "precio": 4316.65,
-    "atr": 5.43,
-    "mide_atr": 8.9,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "barrida_4h",
-     "vela_grande",
-     "tres_en_contra",
-     "ut_en_contra",
-     "ext_2atr",
-     "ny_am",
-     "h1_a_favor",
-     "h4_a_favor",
-     "h1_h4_a_favor",
-     "extremo_dia"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 2,
-     "atr": 1.43
-    }
-   },
-   {
-    "hora_ny": "12:10",
-    "lado": "techo",
-    "precio": 4364.81,
-    "atr": 4.93,
-    "mide_atr": 3.1,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "cierra_a_favor",
-     "ut_en_contra",
-     "ext_2atr",
-     "ext_3atr",
-     "ny_pm",
-     "extremo_dia"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 4,
-     "atr": 1.77
-    }
-   },
-   {
-    "hora_ny": "12:30",
-    "lado": "suelo",
-    "precio": 4349.66,
-    "atr": 5.12,
-    "mide_atr": 8.9,
-    "en_extremo_2h": false,
-    "rasgos": [],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 8,
-     "atr": 1.46
-    }
-   }
-  ],
-  "2026-08-11": [
-   {
-    "hora_ny": "18:00",
-    "lado": "suelo",
-    "precio": 4382.07,
-    "atr": 3.57,
-    "mide_atr": 10.5,
-    "en_extremo_2h": false,
-    "rasgos": [],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 19,
-     "atr": 4.7
-    }
-   },
-   {
-    "hora_ny": "20:45",
-    "lado": "techo",
-    "precio": 4419.35,
-    "atr": 4.16,
-    "mide_atr": 6.2,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "cierra_a_favor",
-     "recupera",
-     "barrida_4h",
-     "barrida_dia",
-     "vela_grande",
-     "ut_en_contra",
-     "ext_2atr",
-     "ext_3atr",
-     "asia",
-     "extremo_dia"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 1,
-     "atr": 2.29
-    }
-   },
-   {
-    "hora_ny": "21:00",
-    "lado": "suelo",
-    "precio": 4393.77,
-    "atr": 4.93,
-    "mide_atr": 8.4,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "recupera",
-     "rsi_medio",
-     "vol_2x",
-     "vela_grande",
-     "tres_en_contra",
-     "ut_en_contra",
-     "ext_2atr",
-     "ext_3atr",
-     "ema200_a_favor",
-     "asia",
-     "h1_a_favor",
-     "h4_a_favor",
-     "h1_h4_a_favor"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 1,
-     "atr": 3.04
-    }
-   },
-   {
-    "hora_ny": "22:15",
-    "lado": "techo",
-    "precio": 4435.27,
-    "atr": 6.23,
-    "mide_atr": 12.6,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "mecha75",
-     "cierra_a_favor",
-     "recupera",
-     "barrida_4h",
-     "barrida_dia",
-     "ut_en_contra",
-     "asia",
-     "extremo_dia"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 1,
-     "atr": 1.42
-    }
-   },
-   {
-    "hora_ny": "03:55",
-    "lado": "suelo",
-    "precio": 4356.68,
-    "atr": 5.2,
-    "mide_atr": 9.1,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "mecha75",
-     "cierra_a_favor",
-     "rsi_medio",
-     "londres",
-     "h1_a_favor",
-     "h4_a_favor",
-     "h1_h4_a_favor"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 1,
-     "atr": 1.24
-    }
-   },
-   {
-    "hora_ny": "09:45",
-    "lado": "techo",
-    "precio": 4404.23,
-    "atr": 6.31,
-    "mide_atr": 6.9,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "mecha75",
-     "cierra_a_favor",
-     "recupera",
-     "barrida_4h",
-     "rsi_medio",
-     "vela_grande",
-     "ut_en_contra",
-     "ny_am"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 1,
-     "atr": 2.67
-    }
-   },
-   {
-    "hora_ny": "14:10",
-    "lado": "suelo",
-    "precio": 4360.37,
-    "atr": 4.17,
-    "mide_atr": 3.3,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "doble",
-     "ut_en_contra",
-     "ny_pm",
-     "h1_a_favor",
-     "h4_a_favor",
-     "h1_h4_a_favor",
-     "extremo_dia"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 1,
-     "atr": 1.54
-    }
-   }
-  ],
-  "2026-08-12": [
-   {
-    "hora_ny": "18:00",
-    "lado": "suelo",
-    "precio": 4360.67,
-    "atr": 3.21,
-    "mide_atr": 5.5,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "mecha75",
-     "cierra_a_favor",
-     "recupera",
-     "rsi_medio",
-     "vela_grande",
-     "asia",
-     "h1_a_favor",
-     "h4_a_favor",
-     "h1_h4_a_favor",
-     "extremo_dia"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 15,
-     "atr": 3.25
-    }
-   },
-   {
-    "hora_ny": "18:30",
-    "lado": "techo",
-    "precio": 4378.25,
-    "atr": 2.74,
-    "mide_atr": 5.7,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "mecha75",
-     "cierra_a_favor",
-     "doble",
-     "rsi_medio",
-     "vela_grande",
-     "ut_en_contra",
-     "ext_2atr",
-     "ext_3atr",
-     "ema200_a_favor",
-     "asia"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 4,
-     "atr": 1.52
-    }
-   },
-   {
-    "hora_ny": "19:05",
-    "lado": "suelo",
-    "precio": 4362.56,
-    "atr": 3.66,
-    "mide_atr": 14.6,
-    "en_extremo_2h": false,
-    "rasgos": [],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 2,
-     "atr": 2.33
-    }
-   },
-   {
-    "hora_ny": "23:05",
-    "lado": "techo",
-    "precio": 4415.91,
-    "atr": 4.59,
-    "mide_atr": 7.0,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "recupera",
-     "barrida_4h",
-     "vela_grande",
-     "ut_en_contra",
-     "ext_2atr",
-     "ext_3atr",
-     "asia"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 2,
-     "atr": 1.85
-    }
-   },
-   {
-    "hora_ny": "01:50",
-    "lado": "suelo",
-    "precio": 4384.0,
-    "atr": 3.98,
-    "mide_atr": 10.1,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "mecha75",
-     "cierra_a_favor",
-     "recupera",
-     "barrida_4h",
-     "rsi_medio",
-     "ut_en_contra",
-     "ext_2atr",
-     "ext_3atr",
-     "ema200_a_favor",
-     "asia",
-     "h1_a_favor",
-     "h4_a_favor",
-     "h1_h4_a_favor"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 1,
-     "atr": 1.77
-    }
-   },
-   {
-    "hora_ny": "05:20",
-    "lado": "techo",
-    "precio": 4424.35,
-    "atr": 3.92,
-    "mide_atr": 10.6,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "mecha75",
-     "cierra_a_favor",
-     "rsi_medio",
-     "vela_grande",
-     "tres_en_contra",
-     "londres",
-     "extremo_dia"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 1,
-     "atr": 2.83
-    }
-   },
-   {
-    "hora_ny": "08:30",
-    "lado": "suelo",
-    "precio": 4382.65,
-    "atr": 7.8,
-    "mide_atr": 7.5,
-    "en_extremo_2h": false,
-    "rasgos": [],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 15,
-     "atr": 5.77
-    }
-   },
-   {
-    "hora_ny": "09:00",
-    "lado": "techo",
-    "precio": 4441.12,
-    "atr": 9.4,
-    "mide_atr": 3.5,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "cierra_a_favor",
-     "recupera",
-     "barrida_4h",
-     "barrida_dia",
-     "rsi_medio",
-     "vela_grande",
-     "ut_en_contra",
-     "ny_am",
-     "extremo_dia"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 2,
-     "atr": 2.03
-    }
-   },
-   {
-    "hora_ny": "09:40",
-    "lado": "suelo",
-    "precio": 4408.56,
-    "atr": 9.11,
-    "mide_atr": 3.4,
-    "en_extremo_2h": false,
-    "rasgos": [],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 1,
-     "atr": 2.09
-    }
-   },
-   {
-    "hora_ny": "10:20",
-    "lado": "techo",
-    "precio": 4439.65,
-    "atr": 8.09,
-    "mide_atr": 5.3,
-    "en_extremo_2h": false,
-    "rasgos": [],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 2,
-     "atr": 2.36
-    }
-   },
-   {
-    "hora_ny": "14:00",
-    "lado": "suelo",
-    "precio": 4396.41,
-    "atr": 5.1,
-    "mide_atr": 4.3,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "mecha75",
-     "recupera",
-     "doble",
-     "barrida_4h",
-     "rsi_medio",
-     "ut_en_contra",
-     "ny_pm",
-     "h1_a_favor",
-     "h4_a_favor",
-     "h1_h4_a_favor"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 2,
-     "atr": 1.84
-    }
-   }
-  ],
-  "2026-08-13": [
-   {
-    "hora_ny": "18:25",
-    "lado": "suelo",
-    "precio": 4398.47,
-    "atr": 2.72,
-    "mide_atr": 18.8,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "vela_grande",
-     "ut_en_contra",
-     "ext_2atr",
-     "ext_3atr",
-     "asia",
-     "h1_a_favor",
-     "h4_a_favor",
-     "h1_h4_a_favor"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 6,
-     "atr": 1.45
-    }
-   },
-   {
-    "hora_ny": "20:30",
-    "lado": "techo",
-    "precio": 4449.63,
-    "atr": 5.54,
-    "mide_atr": 10.5,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "barrida_4h",
-     "barrida_dia",
-     "rsi_extremo",
-     "vol_2x",
-     "vela_grande",
-     "ut_en_contra",
-     "asia",
-     "extremo_dia"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 1,
-     "atr": 2.16
-    }
-   },
-   {
-    "hora_ny": "00:10",
-    "lado": "suelo",
-    "precio": 4391.68,
-    "atr": 4.29,
-    "mide_atr": 3.6,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "barrida_4h",
-     "tres_en_contra",
-     "ut_en_contra",
-     "ext_2atr",
-     "asia",
-     "h1_a_favor",
-     "h4_a_favor",
-     "h1_h4_a_favor",
-     "extremo_dia"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 12,
-     "atr": 3.01
-    }
-   },
-   {
-    "hora_ny": "01:25",
-    "lado": "techo",
-    "precio": 4407.32,
-    "atr": 4.04,
-    "mide_atr": 10.7,
-    "en_extremo_2h": false,
-    "rasgos": [],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 1,
-     "atr": 2.39
-    }
-   },
-   {
-    "hora_ny": "04:10",
-    "lado": "suelo",
-    "precio": 4364.17,
-    "atr": 4.35,
-    "mide_atr": 7.5,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "cierra_a_favor",
-     "recupera",
-     "barrida_4h",
-     "barrida_dia",
-     "tres_en_contra",
-     "ut_en_contra",
-     "londres",
-     "h4_a_favor",
-     "extremo_dia"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 2,
-     "atr": 1.37
-    }
-   },
-   {
-    "hora_ny": "07:15",
-    "lado": "techo",
-    "precio": 4396.64,
-    "atr": 3.25,
-    "mide_atr": 4.2,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "mecha75",
-     "cierra_a_favor",
-     "recupera",
-     "barrida_4h",
-     "ut_en_contra",
-     "ema200_a_favor",
-     "ny_am"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 2,
-     "atr": 2.63
-    }
-   },
-   {
-    "hora_ny": "07:50",
-    "lado": "suelo",
-    "precio": 4382.94,
-    "atr": 3.23,
-    "mide_atr": 5.9,
-    "en_extremo_2h": false,
-    "rasgos": [],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 1,
-     "atr": 1.49
-    }
-   },
-   {
-    "hora_ny": "09:00",
-    "lado": "techo",
-    "precio": 4401.98,
-    "atr": 5.96,
-    "mide_atr": 7.5,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "mecha75",
-     "cierra_a_favor",
-     "recupera",
-     "barrida_4h",
-     "rsi_medio",
-     "vela_grande",
-     "ny_am"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 0,
-     "atr": 1.33
-    }
-   },
-   {
-    "hora_ny": "10:30",
-    "lado": "suelo",
-    "precio": 4357.29,
-    "atr": 7.99,
-    "mide_atr": 3.7,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "mecha75",
-     "cierra_a_favor",
-     "recupera",
-     "barrida_4h",
-     "barrida_dia",
-     "rsi_medio",
-     "vela_grande",
-     "ut_en_contra",
-     "ext_2atr",
-     "ext_3atr",
-     "ny_am",
-     "h4_a_favor",
-     "extremo_dia"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 1,
-     "atr": 2.55
-    }
-   },
-   {
-    "hora_ny": "10:45",
-    "lado": "techo",
-    "precio": 4387.07,
-    "atr": 7.52,
-    "mide_atr": 4.8,
-    "en_extremo_2h": false,
-    "rasgos": [],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 4,
-     "atr": 2.1
-    }
-   },
-   {
-    "hora_ny": "12:20",
-    "lado": "suelo",
-    "precio": 4351.24,
-    "atr": 6.23,
-    "mide_atr": 3.5,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "mecha75",
-     "cierra_a_favor",
-     "recupera",
-     "barrida_4h",
-     "barrida_dia",
-     "rsi_medio",
-     "tres_en_contra",
-     "ny_pm",
-     "h4_a_favor",
-     "extremo_dia"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 0,
-     "atr": 1.15
-    }
-   },
-   {
-    "hora_ny": "13:10",
-    "lado": "techo",
-    "precio": 4373.33,
-    "atr": 4.93,
-    "mide_atr": 6.0,
-    "en_extremo_2h": true,
-    "rasgos": [
-     "mecha60",
-     "mecha75",
-     "cierra_a_favor",
-     "doble",
-     "rsi_medio",
-     "ut_en_contra",
-     "ext_2atr",
-     "ext_3atr",
-     "ema200_a_favor",
-     "ny_pm",
-     "h1_a_favor"
-    ],
-    "avisado_por": [],
-    "ut_tarde": {
-     "velas": 3,
-     "atr": 2.05
-    }
-   }
-  ],
   "2026-08-14": [
    {
     "hora_ny": "18:40",
@@ -24562,6 +22666,203 @@
     }
    }
   ],
+  "2026-12-07": [
+   {
+    "hora_ny": "19:30",
+    "lado": "techo",
+    "precio": 3823.16,
+    "atr": 6.63,
+    "mide_atr": 10.5,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "mecha75",
+     "cierra_a_favor",
+     "recupera",
+     "barrida_4h",
+     "barrida_dia",
+     "ut_en_contra",
+     "asia",
+     "extremo_dia"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 1,
+     "atr": 1.64
+    }
+   },
+   {
+    "hora_ny": "00:50",
+    "lado": "suelo",
+    "precio": 3753.24,
+    "atr": 5.41,
+    "mide_atr": 8.2,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "mecha75",
+     "cierra_a_favor",
+     "rsi_medio",
+     "vela_grande",
+     "ema200_a_favor",
+     "asia",
+     "h1_a_favor",
+     "h4_a_favor",
+     "h1_h4_a_favor"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 2,
+     "atr": 1.31
+    }
+   },
+   {
+    "hora_ny": "03:50",
+    "lado": "techo",
+    "precio": 3797.77,
+    "atr": 5.45,
+    "mide_atr": 8.6,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "mecha75",
+     "cierra_a_favor",
+     "recupera",
+     "barrida_4h",
+     "tres_en_contra",
+     "ut_en_contra",
+     "londres",
+     "extremo_dia"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 2,
+     "atr": 1.19
+    }
+   },
+   {
+    "hora_ny": "08:30",
+    "lado": "suelo",
+    "precio": 3750.71,
+    "atr": 5.47,
+    "mide_atr": 3.4,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "mecha75",
+     "cierra_a_favor",
+     "rsi_medio",
+     "tres_en_contra",
+     "ut_en_contra",
+     "ny_am",
+     "h1_a_favor",
+     "h4_a_favor",
+     "h1_h4_a_favor"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 2,
+     "atr": 2.06
+    }
+   },
+   {
+    "hora_ny": "08:45",
+    "lado": "techo",
+    "precio": 3769.52,
+    "atr": 5.93,
+    "mide_atr": 3.0,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "mecha75",
+     "cierra_a_favor",
+     "rsi_medio",
+     "vela_grande",
+     "tres_en_contra",
+     "ema200_a_favor",
+     "ny_am",
+     "ob_m15"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 1,
+     "atr": 1.85
+    }
+   },
+   {
+    "hora_ny": "09:15",
+    "lado": "suelo",
+    "precio": 3751.51,
+    "atr": 6.48,
+    "mide_atr": 5.8,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "mecha75",
+     "cierra_a_favor",
+     "doble",
+     "rsi_medio",
+     "ny_am",
+     "h1_a_favor",
+     "h4_a_favor",
+     "h1_h4_a_favor"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 0,
+     "atr": 1.16
+    }
+   },
+   {
+    "hora_ny": "09:55",
+    "lado": "techo",
+    "precio": 3789.14,
+    "atr": 7.37,
+    "mide_atr": 5.6,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "barrida_4h",
+     "tres_en_contra",
+     "ut_en_contra",
+     "ext_2atr",
+     "ext_3atr",
+     "ny_am"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 4,
+     "atr": 2.06
+    }
+   },
+   {
+    "hora_ny": "12:30",
+    "lado": "suelo",
+    "precio": 3747.57,
+    "atr": 5.23,
+    "mide_atr": 6.8,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "cierra_a_favor",
+     "rsi_medio",
+     "tres_en_contra",
+     "ut_en_contra",
+     "ext_2atr",
+     "ext_3atr",
+     "ny_pm",
+     "h1_a_favor",
+     "h4_a_favor",
+     "h1_h4_a_favor",
+     "extremo_dia"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 3,
+     "atr": 1.25
+    }
+   }
+  ],
   "2026-12-08": [
    {
     "hora_ny": "23:50",
@@ -24929,6 +23230,585 @@
     }
    }
   ],
+  "2026-12-09": [
+   {
+    "hora_ny": "18:10",
+    "lado": "suelo",
+    "precio": 3751.29,
+    "atr": 2.72,
+    "mide_atr": 7.8,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "mecha75",
+     "cierra_a_favor",
+     "rsi_medio",
+     "tres_en_contra",
+     "ut_en_contra",
+     "asia",
+     "ob_m15",
+     "h4_a_favor",
+     "extremo_dia"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 2,
+     "atr": 2.64
+    }
+   },
+   {
+    "hora_ny": "19:50",
+    "lado": "techo",
+    "precio": 3772.48,
+    "atr": 3.45,
+    "mide_atr": 8.4,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "rsi_medio",
+     "vol_2x",
+     "vela_grande",
+     "ut_en_contra",
+     "ema200_a_favor",
+     "asia"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 1,
+     "atr": 2.88
+    }
+   },
+   {
+    "hora_ny": "20:05",
+    "lado": "suelo",
+    "precio": 3743.51,
+    "atr": 5.63,
+    "mide_atr": 4.0,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "recupera",
+     "barrida_4h",
+     "barrida_dia",
+     "rsi_medio",
+     "vol_2x",
+     "vela_grande",
+     "ut_en_contra",
+     "asia",
+     "ob_m15",
+     "h1_a_favor",
+     "h4_a_favor",
+     "h1_h4_a_favor",
+     "extremo_dia"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 11,
+     "atr": 1.23
+    }
+   },
+   {
+    "hora_ny": "20:20",
+    "lado": "techo",
+    "precio": 3761.93,
+    "atr": 6.21,
+    "mide_atr": 4.1,
+    "en_extremo_2h": false,
+    "rasgos": [],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 14,
+     "atr": 3.2
+    }
+   },
+   {
+    "hora_ny": "21:40",
+    "lado": "suelo",
+    "precio": 3736.56,
+    "atr": 7.13,
+    "mide_atr": 6.7,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "mecha75",
+     "cierra_a_favor",
+     "rsi_medio",
+     "tres_en_contra",
+     "ut_en_contra",
+     "asia",
+     "h4_a_favor",
+     "extremo_dia"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 2,
+     "atr": 1.86
+    }
+   },
+   {
+    "hora_ny": "23:30",
+    "lado": "techo",
+    "precio": 3784.45,
+    "atr": 4.88,
+    "mide_atr": 7.1,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "vol_bajo",
+     "ut_en_contra",
+     "ext_2atr",
+     "asia"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 6,
+     "atr": 1.79
+    }
+   },
+   {
+    "hora_ny": "02:05",
+    "lado": "suelo",
+    "precio": 3750.02,
+    "atr": 4.29,
+    "mide_atr": 5.7,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "mecha75",
+     "cierra_a_favor",
+     "recupera",
+     "barrida_4h",
+     "rsi_medio",
+     "ut_en_contra",
+     "ext_2atr",
+     "ext_3atr",
+     "londres",
+     "h4_a_favor"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 1,
+     "atr": 2.35
+    }
+   },
+   {
+    "hora_ny": "02:55",
+    "lado": "techo",
+    "precio": 3774.43,
+    "atr": 4.44,
+    "mide_atr": 3.9,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "mecha75",
+     "cierra_a_favor",
+     "recupera",
+     "rsi_medio",
+     "tres_en_contra",
+     "ut_en_contra",
+     "ext_2atr",
+     "ext_3atr",
+     "londres"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 1,
+     "atr": 2.89
+    }
+   },
+   {
+    "hora_ny": "03:30",
+    "lado": "suelo",
+    "precio": 3757.16,
+    "atr": 4.99,
+    "mide_atr": 6.3,
+    "en_extremo_2h": false,
+    "rasgos": [],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 0,
+     "atr": 1.15
+    }
+   },
+   {
+    "hora_ny": "05:05",
+    "lado": "techo",
+    "precio": 3788.58,
+    "atr": 4.42,
+    "mide_atr": 4.3,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "mecha75",
+     "cierra_a_favor",
+     "recupera",
+     "barrida_4h",
+     "rsi_medio",
+     "vol_bajo",
+     "tres_en_contra",
+     "ut_en_contra",
+     "londres"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 1,
+     "atr": 1.58
+    }
+   },
+   {
+    "hora_ny": "07:25",
+    "lado": "suelo",
+    "precio": 3769.48,
+    "atr": 3.05,
+    "mide_atr": 15.5,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "cierra_a_favor",
+     "recupera",
+     "rsi_medio",
+     "ut_en_contra",
+     "ext_2atr",
+     "ema200_a_favor",
+     "ny_am",
+     "fvg_m15",
+     "h1_a_favor",
+     "h4_a_favor",
+     "h1_h4_a_favor"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 1,
+     "atr": 2.15
+    }
+   },
+   {
+    "hora_ny": "10:10",
+    "lado": "techo",
+    "precio": 3816.86,
+    "atr": 6.41,
+    "mide_atr": 6.7,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "barrida_4h",
+     "barrida_dia",
+     "rsi_extremo",
+     "vela_grande",
+     "tres_en_contra",
+     "ut_en_contra",
+     "ext_2atr",
+     "ext_3atr",
+     "ny_am",
+     "extremo_dia"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 2,
+     "atr": 2.35
+    }
+   },
+   {
+    "hora_ny": "13:10",
+    "lado": "suelo",
+    "precio": 3773.68,
+    "atr": 4.01,
+    "mide_atr": 3.2,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "recupera",
+     "barrida_4h",
+     "rsi_medio",
+     "ut_en_contra",
+     "ext_2atr",
+     "ny_pm",
+     "ob_h1",
+     "h1_a_favor",
+     "h4_a_favor",
+     "h1_h4_a_favor"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 7,
+     "atr": 2.13
+    }
+   },
+   {
+    "hora_ny": "13:55",
+    "lado": "techo",
+    "precio": 3786.58,
+    "atr": 3.78,
+    "mide_atr": 18.2,
+    "en_extremo_2h": false,
+    "rasgos": [],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 1,
+     "atr": 9.49
+    }
+   },
+   {
+    "hora_ny": "14:15",
+    "lado": "suelo",
+    "precio": 3717.8,
+    "atr": 8.9,
+    "mide_atr": 10.0,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "mecha75",
+     "cierra_a_favor",
+     "recupera",
+     "barrida_4h",
+     "barrida_dia",
+     "vela_grande",
+     "ny_pm",
+     "h1_a_favor",
+     "h4_a_favor",
+     "h1_h4_a_favor",
+     "extremo_dia"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 0,
+     "atr": 1.92
+    }
+   },
+   {
+    "hora_ny": "15:00",
+    "lado": "techo",
+    "precio": 3806.72,
+    "atr": 16.17,
+    "mide_atr": 4.0,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "barrida_4h",
+     "vela_grande",
+     "ut_en_contra",
+     "ext_2atr",
+     "ext_3atr",
+     "ny_pm",
+     "extremo_dia"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 1,
+     "atr": 1.57
+    }
+   },
+   {
+    "hora_ny": "15:20",
+    "lado": "suelo",
+    "precio": 3742.45,
+    "atr": 17.65,
+    "mide_atr": 6.3,
+    "en_extremo_2h": false,
+    "rasgos": [],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 2,
+     "atr": 2.13
+    }
+   }
+  ],
+  "2026-12-10": [
+   {
+    "hora_ny": "16:00",
+    "lado": "techo",
+    "precio": 3854.05,
+    "atr": 17.59,
+    "mide_atr": 5.7,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "mecha75",
+     "cierra_a_favor",
+     "recupera",
+     "barrida_4h",
+     "barrida_dia",
+     "tres_en_contra",
+     "ut_en_contra",
+     "ext_2atr",
+     "ext_3atr",
+     "ny_pm",
+     "extremo_dia"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 12,
+     "atr": 1.72
+    }
+   },
+   {
+    "hora_ny": "20:45",
+    "lado": "suelo",
+    "precio": 3754.16,
+    "atr": 10.2,
+    "mide_atr": 4.8,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "mecha75",
+     "cierra_a_favor",
+     "recupera",
+     "barrida_4h",
+     "tres_en_contra",
+     "ut_en_contra",
+     "ext_2atr",
+     "asia",
+     "h1_a_favor",
+     "h4_a_favor",
+     "h1_h4_a_favor"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 9,
+     "atr": 1.51
+    }
+   },
+   {
+    "hora_ny": "00:25",
+    "lado": "techo",
+    "precio": 3803.05,
+    "atr": 5.13,
+    "mide_atr": 9.1,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "recupera",
+     "doble",
+     "barrida_4h",
+     "rsi_medio",
+     "ut_en_contra",
+     "ext_2atr",
+     "ext_3atr",
+     "asia"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 1,
+     "atr": 2.69
+    }
+   },
+   {
+    "hora_ny": "03:10",
+    "lado": "suelo",
+    "precio": 3756.18,
+    "atr": 5.25,
+    "mide_atr": 6.4,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "mecha75",
+     "cierra_a_favor",
+     "rsi_medio",
+     "vela_grande",
+     "londres",
+     "h4_a_favor"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 1,
+     "atr": 1.78
+    }
+   },
+   {
+    "hora_ny": "06:20",
+    "lado": "techo",
+    "precio": 3789.95,
+    "atr": 4.9,
+    "mide_atr": 3.3,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "recupera",
+     "barrida_4h",
+     "tres_en_contra",
+     "ut_en_contra",
+     "ext_2atr",
+     "ext_3atr",
+     "londres"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 4,
+     "atr": 1.8
+    }
+   },
+   {
+    "hora_ny": "07:10",
+    "lado": "suelo",
+    "precio": 3773.57,
+    "atr": 4.6,
+    "mide_atr": 3.8,
+    "en_extremo_2h": false,
+    "rasgos": [],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 1,
+     "atr": 2.51
+    }
+   },
+   {
+    "hora_ny": "07:25",
+    "lado": "techo",
+    "precio": 3791.04,
+    "atr": 4.89,
+    "mide_atr": 3.7,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "mecha75",
+     "recupera",
+     "barrida_4h",
+     "rsi_medio",
+     "ut_en_contra",
+     "ny_am"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 1,
+     "atr": 2.29
+    }
+   },
+   {
+    "hora_ny": "08:00",
+    "lado": "suelo",
+    "precio": 3773.02,
+    "atr": 6.01,
+    "mide_atr": 9.7,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "mecha75",
+     "cierra_a_favor",
+     "recupera",
+     "doble",
+     "rsi_medio",
+     "vela_grande",
+     "ema200_a_favor",
+     "ny_am",
+     "h4_a_favor"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 0,
+     "atr": 2.02
+    }
+   },
+   {
+    "hora_ny": "08:30",
+    "lado": "techo",
+    "precio": 3831.34,
+    "atr": 10.88,
+    "mide_atr": 13.8,
+    "en_extremo_2h": false,
+    "rasgos": [],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 0,
+     "atr": 4.4
+    }
+   }
+  ],
   "2026-12-11": [
    {
     "hora_ny": "19:25",
@@ -25116,6 +23996,990 @@
     "ut_tarde": {
      "velas": 1,
      "atr": 1.35
+    }
+   }
+  ],
+  "2026-12-14": [
+   {
+    "hora_ny": "19:20",
+    "lado": "techo",
+    "precio": 3747.59,
+    "atr": 4.7,
+    "mide_atr": 9.4,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "mecha75",
+     "cierra_a_favor",
+     "recupera",
+     "barrida_4h",
+     "barrida_dia",
+     "rsi_medio",
+     "vela_grande",
+     "asia",
+     "extremo_dia"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 0,
+     "atr": 1.92
+    }
+   },
+   {
+    "hora_ny": "21:05",
+    "lado": "suelo",
+    "precio": 3703.6,
+    "atr": 6.32,
+    "mide_atr": 3.0,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "mecha75",
+     "cierra_a_favor",
+     "rsi_medio",
+     "vela_grande",
+     "tres_en_contra",
+     "asia",
+     "fvg_m15"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 1,
+     "atr": 1.55
+    }
+   },
+   {
+    "hora_ny": "21:40",
+    "lado": "techo",
+    "precio": 3722.73,
+    "atr": 6.0,
+    "mide_atr": 3.8,
+    "en_extremo_2h": false,
+    "rasgos": [],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 2,
+     "atr": 1.78
+    }
+   },
+   {
+    "hora_ny": "00:00",
+    "lado": "suelo",
+    "precio": 3699.94,
+    "atr": 3.6,
+    "mide_atr": 4.5,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "mecha75",
+     "cierra_a_favor",
+     "recupera",
+     "barrida_4h",
+     "rsi_medio",
+     "vela_grande",
+     "asia"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 0,
+     "atr": 1.33
+    }
+   },
+   {
+    "hora_ny": "02:00",
+    "lado": "techo",
+    "precio": 3716.2,
+    "atr": 4.75,
+    "mide_atr": 8.6,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "rsi_medio",
+     "ut_en_contra",
+     "londres",
+     "h1_a_favor",
+     "h4_a_favor",
+     "h1_h4_a_favor"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 4,
+     "atr": 1.3
+    }
+   },
+   {
+    "hora_ny": "05:35",
+    "lado": "suelo",
+    "precio": 3675.49,
+    "atr": 4.23,
+    "mide_atr": 10.1,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "mecha75",
+     "cierra_a_favor",
+     "recupera",
+     "barrida_4h",
+     "barrida_dia",
+     "ut_en_contra",
+     "ext_2atr",
+     "ext_3atr",
+     "londres",
+     "extremo_dia"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 1,
+     "atr": 2.19
+    }
+   },
+   {
+    "hora_ny": "07:50",
+    "lado": "techo",
+    "precio": 3718.13,
+    "atr": 4.36,
+    "mide_atr": 5.4,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "mecha75",
+     "barrida_4h",
+     "rsi_extremo",
+     "ut_en_contra",
+     "ext_2atr",
+     "ext_3atr",
+     "ny_am",
+     "h1_a_favor",
+     "h4_a_favor",
+     "h1_h4_a_favor"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 2,
+     "atr": 3.46
+    }
+   },
+   {
+    "hora_ny": "08:10",
+    "lado": "suelo",
+    "precio": 3694.46,
+    "atr": 5.06,
+    "mide_atr": 3.6,
+    "en_extremo_2h": false,
+    "rasgos": [],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 3,
+     "atr": 2.09
+    }
+   },
+   {
+    "hora_ny": "08:50",
+    "lado": "techo",
+    "precio": 3712.47,
+    "atr": 5.4,
+    "mide_atr": 10.8,
+    "en_extremo_2h": false,
+    "rasgos": [],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 2,
+     "atr": 1.54
+    }
+   },
+   {
+    "hora_ny": "12:15",
+    "lado": "suelo",
+    "precio": 3654.36,
+    "atr": 5.29,
+    "mide_atr": 3.4,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "barrida_4h",
+     "barrida_dia",
+     "ut_en_contra",
+     "ext_2atr",
+     "ext_3atr",
+     "ny_pm",
+     "ob_m15",
+     "extremo_dia"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 4,
+     "atr": 2.2
+    }
+   },
+   {
+    "hora_ny": "13:45",
+    "lado": "techo",
+    "precio": 3672.19,
+    "atr": 4.22,
+    "mide_atr": 3.3,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "mecha75",
+     "cierra_a_favor",
+     "recupera",
+     "rsi_medio",
+     "vol_bajo",
+     "tres_en_contra",
+     "ut_en_contra",
+     "ema200_a_favor",
+     "ny_pm",
+     "h1_a_favor",
+     "h4_a_favor",
+     "h1_h4_a_favor"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 3,
+     "atr": 1.93
+    }
+   }
+  ],
+  "2026-12-15": [
+   {
+    "hora_ny": "18:30",
+    "lado": "suelo",
+    "precio": 3652.65,
+    "atr": 3.12,
+    "mide_atr": 10.2,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "barrida_4h",
+     "barrida_dia",
+     "vela_grande",
+     "ut_en_contra",
+     "ext_2atr",
+     "ext_3atr",
+     "asia",
+     "ob_m15",
+     "extremo_dia"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 1,
+     "atr": 1.73
+    }
+   },
+   {
+    "hora_ny": "19:30",
+    "lado": "techo",
+    "precio": 3684.62,
+    "atr": 4.72,
+    "mide_atr": 3.5,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "mecha75",
+     "cierra_a_favor",
+     "recupera",
+     "barrida_4h",
+     "vela_grande",
+     "tres_en_contra",
+     "ema200_a_favor",
+     "asia",
+     "ob_m15",
+     "h1_a_favor",
+     "h4_a_favor",
+     "h1_h4_a_favor"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 0,
+     "atr": 1.38
+    }
+   },
+   {
+    "hora_ny": "20:20",
+    "lado": "suelo",
+    "precio": 3668.02,
+    "atr": 5.28,
+    "mide_atr": 7.6,
+    "en_extremo_2h": false,
+    "rasgos": [],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 2,
+     "atr": 1.21
+    }
+   },
+   {
+    "hora_ny": "00:05",
+    "lado": "techo",
+    "precio": 3708.29,
+    "atr": 3.95,
+    "mide_atr": 4.4,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "mecha75",
+     "cierra_a_favor",
+     "tres_en_contra",
+     "ut_en_contra",
+     "ext_2atr",
+     "ext_3atr",
+     "asia",
+     "h4_a_favor",
+     "extremo_dia"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 4,
+     "atr": 1.4
+    }
+   },
+   {
+    "hora_ny": "01:10",
+    "lado": "suelo",
+    "precio": 3690.94,
+    "atr": 4.36,
+    "mide_atr": 4.8,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "mecha75",
+     "cierra_a_favor",
+     "recupera",
+     "rsi_medio",
+     "tres_en_contra",
+     "ut_en_contra",
+     "ema200_a_favor",
+     "asia"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 7,
+     "atr": 1.41
+    }
+   },
+   {
+    "hora_ny": "02:45",
+    "lado": "techo",
+    "precio": 3711.8,
+    "atr": 3.92,
+    "mide_atr": 4.0,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "mecha75",
+     "cierra_a_favor",
+     "rsi_medio",
+     "ut_en_contra",
+     "ext_2atr",
+     "ext_3atr",
+     "londres",
+     "h1_a_favor",
+     "h4_a_favor",
+     "h1_h4_a_favor",
+     "extremo_dia"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 3,
+     "atr": 1.21
+    }
+   },
+   {
+    "hora_ny": "04:20",
+    "lado": "suelo",
+    "precio": 3696.07,
+    "atr": 3.33,
+    "mide_atr": 3.8,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "doble",
+     "rsi_medio",
+     "ut_en_contra",
+     "ema200_a_favor",
+     "londres",
+     "h1_a_favor"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 5,
+     "atr": 2.47
+    }
+   },
+   {
+    "hora_ny": "05:05",
+    "lado": "techo",
+    "precio": 3708.61,
+    "atr": 3.25,
+    "mide_atr": 4.9,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "mecha75",
+     "cierra_a_favor",
+     "recupera",
+     "rsi_medio",
+     "ut_en_contra",
+     "londres",
+     "h4_a_favor",
+     "extremo_dia"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 1,
+     "atr": 1.64
+    }
+   },
+   {
+    "hora_ny": "06:30",
+    "lado": "suelo",
+    "precio": 3692.59,
+    "atr": 3.52,
+    "mide_atr": 5.8,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "cierra_a_favor",
+     "recupera",
+     "barrida_4h",
+     "rsi_medio",
+     "ut_en_contra",
+     "ema200_a_favor",
+     "londres",
+     "h1_a_favor"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 7,
+     "atr": 1.7
+    }
+   },
+   {
+    "hora_ny": "08:15",
+    "lado": "techo",
+    "precio": 3712.92,
+    "atr": 3.57,
+    "mide_atr": 11.4,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "barrida_4h",
+     "ut_en_contra",
+     "ext_2atr",
+     "ext_3atr",
+     "ny_am",
+     "h4_a_favor",
+     "extremo_dia"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 1,
+     "atr": 1.75
+    }
+   },
+   {
+    "hora_ny": "09:00",
+    "lado": "suelo",
+    "precio": 3672.22,
+    "atr": 5.63,
+    "mide_atr": 9.7,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "cierra_a_favor",
+     "recupera",
+     "barrida_4h",
+     "rsi_extremo",
+     "tres_en_contra",
+     "ut_en_contra",
+     "ext_2atr",
+     "ext_3atr",
+     "ny_am",
+     "ob_m15"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 1,
+     "atr": 1.97
+    }
+   },
+   {
+    "hora_ny": "13:00",
+    "lado": "techo",
+    "precio": 3726.6,
+    "atr": 5.01,
+    "mide_atr": 4.8,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "mecha75",
+     "cierra_a_favor",
+     "ut_en_contra",
+     "ext_2atr",
+     "ext_3atr",
+     "ny_pm",
+     "extremo_dia"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 5,
+     "atr": 2.07
+    }
+   }
+  ],
+  "2026-12-16": [
+   {
+    "hora_ny": "19:15",
+    "lado": "suelo",
+    "precio": 3686.38,
+    "atr": 3.82,
+    "mide_atr": 4.6,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "cierra_a_favor",
+     "recupera",
+     "barrida_4h",
+     "tres_en_contra",
+     "ut_en_contra",
+     "ext_2atr",
+     "ext_3atr",
+     "asia"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 1,
+     "atr": 1.68
+    }
+   },
+   {
+    "hora_ny": "19:40",
+    "lado": "techo",
+    "precio": 3704.08,
+    "atr": 4.25,
+    "mide_atr": 7.9,
+    "en_extremo_2h": false,
+    "rasgos": [],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 1,
+     "atr": 2.31
+    }
+   },
+   {
+    "hora_ny": "21:10",
+    "lado": "suelo",
+    "precio": 3670.63,
+    "atr": 5.73,
+    "mide_atr": 4.2,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "mecha75",
+     "cierra_a_favor",
+     "tres_en_contra",
+     "ut_en_contra",
+     "ext_2atr",
+     "ext_3atr",
+     "asia",
+     "extremo_dia"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 4,
+     "atr": 1.22
+    }
+   },
+   {
+    "hora_ny": "22:05",
+    "lado": "techo",
+    "precio": 3694.6,
+    "atr": 5.89,
+    "mide_atr": 8.0,
+    "en_extremo_2h": false,
+    "rasgos": [],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 3,
+     "atr": 1.91
+    }
+   },
+   {
+    "hora_ny": "04:20",
+    "lado": "suelo",
+    "precio": 3647.48,
+    "atr": 4.77,
+    "mide_atr": 4.6,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "barrida_4h",
+     "barrida_dia",
+     "vela_grande",
+     "ut_en_contra",
+     "ext_2atr",
+     "ext_3atr",
+     "londres",
+     "extremo_dia"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 2,
+     "atr": 3.39
+    }
+   },
+   {
+    "hora_ny": "05:10",
+    "lado": "techo",
+    "precio": 3669.59,
+    "atr": 4.81,
+    "mide_atr": 4.4,
+    "en_extremo_2h": false,
+    "rasgos": [],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 0,
+     "atr": 1.27
+    }
+   },
+   {
+    "hora_ny": "06:10",
+    "lado": "suelo",
+    "precio": 3648.56,
+    "atr": 4.15,
+    "mide_atr": 4.0,
+    "en_extremo_2h": false,
+    "rasgos": [],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 2,
+     "atr": 1.5
+    }
+   },
+   {
+    "hora_ny": "06:35",
+    "lado": "techo",
+    "precio": 3665.14,
+    "atr": 4.06,
+    "mide_atr": 9.8,
+    "en_extremo_2h": false,
+    "rasgos": [],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 2,
+     "atr": 1.77
+    }
+   },
+   {
+    "hora_ny": "08:35",
+    "lado": "suelo",
+    "precio": 3625.4,
+    "atr": 6.09,
+    "mide_atr": 4.0,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "recupera",
+     "barrida_4h",
+     "barrida_dia",
+     "rsi_extremo",
+     "ut_en_contra",
+     "ext_2atr",
+     "ext_3atr",
+     "ny_am",
+     "extremo_dia"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 1,
+     "atr": 1.76
+    }
+   },
+   {
+    "hora_ny": "09:30",
+    "lado": "techo",
+    "precio": 3649.79,
+    "atr": 6.28,
+    "mide_atr": 5.8,
+    "en_extremo_2h": false,
+    "rasgos": [],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 1,
+     "atr": 1.73
+    }
+   },
+   {
+    "hora_ny": "11:35",
+    "lado": "suelo",
+    "precio": 3613.62,
+    "atr": 5.94,
+    "mide_atr": 7.9,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "mecha75",
+     "cierra_a_favor",
+     "recupera",
+     "barrida_4h",
+     "barrida_dia",
+     "rsi_medio",
+     "ut_en_contra",
+     "ny_pm",
+     "extremo_dia"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 2,
+     "atr": 1.85
+    }
+   }
+  ],
+  "2026-12-17": [
+   {
+    "hora_ny": "18:20",
+    "lado": "techo",
+    "precio": 3677.35,
+    "atr": 4.02,
+    "mide_atr": 6.1,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "barrida_4h",
+     "rsi_extremo",
+     "vela_grande",
+     "ut_en_contra",
+     "ext_2atr",
+     "ext_3atr",
+     "asia",
+     "h1_a_favor",
+     "h4_a_favor",
+     "h1_h4_a_favor"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 1,
+     "atr": 1.56
+    }
+   },
+   {
+    "hora_ny": "20:00",
+    "lado": "suelo",
+    "precio": 3652.79,
+    "atr": 4.71,
+    "mide_atr": 4.2,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "mecha75",
+     "cierra_a_favor",
+     "recupera",
+     "rsi_medio",
+     "vol_2x",
+     "vela_grande",
+     "tres_en_contra",
+     "ema200_a_favor",
+     "asia",
+     "fvg_h1"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 0,
+     "atr": 2.99
+    }
+   },
+   {
+    "hora_ny": "20:10",
+    "lado": "techo",
+    "precio": 3672.52,
+    "atr": 4.72,
+    "mide_atr": 3.1,
+    "en_extremo_2h": false,
+    "rasgos": [],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 1,
+     "atr": 2.47
+    }
+   },
+   {
+    "hora_ny": "20:20",
+    "lado": "suelo",
+    "precio": 3657.83,
+    "atr": 5.21,
+    "mide_atr": 5.6,
+    "en_extremo_2h": false,
+    "rasgos": [],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 2,
+     "atr": 2.49
+    }
+   },
+   {
+    "hora_ny": "02:40",
+    "lado": "techo",
+    "precio": 3686.92,
+    "atr": 3.35,
+    "mide_atr": 5.0,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "recupera",
+     "doble",
+     "barrida_4h",
+     "barrida_dia",
+     "rsi_medio",
+     "ut_en_contra",
+     "londres",
+     "h4_a_favor",
+     "extremo_dia"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 1,
+     "atr": 1.4
+    }
+   },
+   {
+    "hora_ny": "03:10",
+    "lado": "suelo",
+    "precio": 3670.28,
+    "atr": 3.85,
+    "mide_atr": 4.4,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "cierra_a_favor",
+     "recupera",
+     "barrida_4h",
+     "ut_en_contra",
+     "ext_2atr",
+     "ext_3atr",
+     "ema200_a_favor",
+     "londres",
+     "ob_m15",
+     "h1_a_favor"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 6,
+     "atr": 1.6
+    }
+   },
+   {
+    "hora_ny": "05:20",
+    "lado": "techo",
+    "precio": 3687.14,
+    "atr": 3.66,
+    "mide_atr": 4.1,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "mecha75",
+     "cierra_a_favor",
+     "recupera",
+     "barrida_4h",
+     "barrida_dia",
+     "rsi_medio",
+     "ut_en_contra",
+     "londres",
+     "h4_a_favor",
+     "extremo_dia"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 1,
+     "atr": 2.78
+    }
+   },
+   {
+    "hora_ny": "06:15",
+    "lado": "suelo",
+    "precio": 3672.15,
+    "atr": 3.59,
+    "mide_atr": 7.4,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "mecha75",
+     "cierra_a_favor",
+     "doble",
+     "rsi_medio",
+     "ut_en_contra",
+     "ema200_a_favor",
+     "londres",
+     "h1_a_favor"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 4,
+     "atr": 1.54
+    }
+   },
+   {
+    "hora_ny": "08:05",
+    "lado": "techo",
+    "precio": 3698.82,
+    "atr": 4.71,
+    "mide_atr": 8.0,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "recupera",
+     "barrida_4h",
+     "barrida_dia",
+     "vela_grande",
+     "tres_en_contra",
+     "ut_en_contra",
+     "ext_2atr",
+     "ny_am",
+     "h4_a_favor",
+     "extremo_dia"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 1,
+     "atr": 2.21
+    }
+   },
+   {
+    "hora_ny": "10:05",
+    "lado": "suelo",
+    "precio": 3661.13,
+    "atr": 6.26,
+    "mide_atr": 9.3,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "mecha75",
+     "cierra_a_favor",
+     "recupera",
+     "barrida_4h",
+     "rsi_medio",
+     "tres_en_contra",
+     "ut_en_contra",
+     "ny_am"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 1,
+     "atr": 1.93
+    }
+   },
+   {
+    "hora_ny": "13:25",
+    "lado": "techo",
+    "precio": 3719.19,
+    "atr": 4.66,
+    "mide_atr": 5.7,
+    "en_extremo_2h": true,
+    "rasgos": [
+     "mecha60",
+     "mecha75",
+     "cierra_a_favor",
+     "recupera",
+     "barrida_4h",
+     "barrida_dia",
+     "ut_en_contra",
+     "ext_2atr",
+     "ext_3atr",
+     "ny_pm",
+     "extremo_dia"
+    ],
+    "avisado_por": [],
+    "ut_tarde": {
+     "velas": 1,
+     "atr": 2.41
     }
    }
   ]
