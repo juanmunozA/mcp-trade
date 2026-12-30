@@ -5,6 +5,7 @@ Ayuda para operar XAUUSD (oro) en MT5. Se responde en español.
 ## Cómo correr las cosas
 
 - Python siempre con `.venv\Scripts\python.exe` (el Python del sistema no tiene MetaTrader5).
+- Panel web local (solo lectura): `python -m panel` o doble clic en `panel.cmd`; abre en http://127.0.0.1:8800.
 - Lectura en vivo: `materias.red.terminal.conectar()` se conecta por ruta, sin login. No usar scripts que hagan login: cambian la cuenta abierta en el terminal del usuario.
 - `terminal.velas(mt5, tf, n)` devuelve solo velas cerradas; `copy_rates_from_pos` incluye la vela viva.
 - Hora NY = hora del servidor − 7 h. El día del servidor empieza a las 17:00 NY.

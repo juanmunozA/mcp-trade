@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>MCP Trade</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23d9a441'/%3E%3Cpath d='M9 7v18M16 11v12M23 5v14' stroke='%23101317' stroke-width='3.4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<header class="barra">
+  <div class="marca">MCP Trade</div>
+  <div class="precio" aria-label="Precio de XAUUSD">
+    <span class="simbolo">XAUUSD</span>
+    <b id="bid">—</b>
+    <span id="spread" class="tenue"></span>
+  </div>
+  <nav id="nav" aria-label="Secciones">
+    <a href="#mesa">Mesa</a><a href="#cuenta">Cuenta</a><a href="#evidencia">Evidencia</a><a href="#noticias">Noticias</a><a href="#piloto">Piloto</a>
+  </nav>
+  <div class="conexion"><span id="sesion"></span><span id="estado" class="estado">Conectando…</span></div>
+</header>
+<div id="aviso" class="aviso" role="status" hidden></div>
+
+<main>
+<section id="v-mesa" class="vista mesa">
+  <div class="principal">
+  <div class="panel grafico">
+    <div class="herramientas">
+      <div id="marcos" class="segmentos" role="group" aria-label="Marco temporal"></div>
+      <div id="capas" class="capas" role="group" aria-label="Capas del gráfico"></div>
+      <span id="leyenda" class="leyenda"></span>
+    </div>
+    <div id="lienzo"></div>
+    <p class="pie-grafico">Horas en Nueva York. Las señales y la línea del sistema se ven en 30M, que es donde se midieron.</p>
+  </div>
+  <div class="panel" id="p-posiciones"><p class="suave">Conectando con MT5…</p></div>
+  </div>
+  <aside class="lateral">
+    <div class="panel" id="p-riesgo"><h2>Lo que puedes perder</h2><p class="nota">Conectando con MT5…</p></div>
+    <div class="panel" id="p-sistema"><h2>Sistema medido, 30M</h2><p class="nota">Calculando…</p></div>
+    <div class="panel" id="p-calc">
+      <h2>Tamaño de la posición</h2>
+      <div class="campos">
+        <label>Riesgo en USD<input id="c-riesgo" type="number" min="1" step="10" inputmode="decimal"></label>
+        <label>Stop a (USD por onza)<input id="c-stop" type="number" min="0.1" step="0.5" inputmode="decimal"></label>
+      </div>
+      <div id="c-salida" aria-live="polite"></div>
+    </div>
+    <div class="panel" id="p-proyeccion"><h2>Hasta dónde puede llegar</h2><p class="nota">Calculando…</p></div>
+    <div class="panel" id="p-dato"></div>
+  </aside>
+</section>
+
+<section id="v-cuenta" class="vista" hidden></section>
+<section id="v-evidencia" class="vista" hidden></section>
+<section id="v-noticias" class="vista" hidden></section>
+<section id="v-piloto" class="vista" hidden></section>
+</main>
+<div id="globo" class="globo" hidden></div>
+<script src="/charts.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
