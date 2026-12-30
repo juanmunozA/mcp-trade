@@ -243,7 +243,10 @@ def en_curso(h, lo, c, tf: str = "M5", d: dict | None = None) -> dict | None:
         else:
             return None
         i_conf, confirmado = ic, True
-        prof = float(B - lo[despues].min() if lado > 0 else h[despues].max() - B)
+        if despues.start >= len(lo):   # el extremo es la ultima vela cerrada: aun no rebota
+            prof = 0.0
+        else:
+            prof = float(B - lo[despues].min() if lado > 0 else h[despues].max() - B)
     pierna = abs(B - A)
     pa = pierna / a[i_conf]
     if pa < MIN_PIERNA:
